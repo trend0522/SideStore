@@ -101,7 +101,7 @@ struct WirelessPairTargetDialog: View {
                 .fill(color)
                 .frame(width: 5, height: 5)
             
-            Text(name)
+            Text(zhL(name))
                 .font(.system(size: 11, weight: .semibold))
                 .foregroundColor(.secondary)
         }
@@ -135,7 +135,7 @@ struct WirelessPairTargetDialog: View {
                         .foregroundColor(isSelected ? .accentColor : .secondary)
                         .frame(width: 20)
                     
-                    Text(iface.name)
+                    Text(zhL(iface.name))
                         .font(.subheadline)
                         .fontWeight(.bold)
                         .foregroundColor(.primary)
@@ -261,7 +261,7 @@ struct WirelessPairTargetDialog: View {
                         .foregroundColor(isSelected ? .green : Color(.tertiaryLabel))
                 }
                 
-                Text(target.name)
+                Text(zhL(target.name))
                     .font(.footnote)
                     .fontWeight(.bold)
                     .foregroundColor(.primary)

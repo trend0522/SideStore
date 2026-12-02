@@ -61,7 +61,7 @@ struct AppPermissionsCard<Permission: AppPermissionProtocol>: View
     }
     
     var body: some View {
-        let title = Text(title)
+        let title = Text(zhL(title))
             .font(.title3)
             .bold()
             .minimumScaleFactor(0.1) // Avoid clipping during matchedGeometryEffect animation.
@@ -83,7 +83,7 @@ struct AppPermissionsCard<Permission: AppPermissionProtocol>: View
                 }
                 
                 VStack(spacing: 20) {
-                    Text(description)
+                    Text(zhL(description))
                         .font(.subheadline)
                         .fixedSize(horizontal: false, vertical: true)
                     
@@ -142,7 +142,7 @@ struct AppPermissionsCard<Permission: AppPermissionProtocol>: View
         GridRow {
             SwiftUI.Button(action: { show(permission) }) {
                 HStack {
-                    let text = Text(permission.localizedDisplayName)
+                    let text = Text(zhL(permission.localizedDisplayName))
                         .font(.body)
                         .bold()
                         .minimumScaleFactor(0.33)
@@ -185,7 +185,7 @@ struct AppPermissionsCard<Permission: AppPermissionProtocol>: View
                 .fixedSize(horizontal: false, vertical: true)
                 .matchedGeometryEffect(id: TransitionKey.icon(permission), in: animation)
             
-            Text(permission.localizedDisplayName)
+            Text(zhL(permission.localizedDisplayName))
                 .font(.title2)
                 .bold()
                 .minimumScaleFactor(0.1) // Avoid clipping during matchedGeometryEffect animation.
@@ -193,7 +193,7 @@ struct AppPermissionsCard<Permission: AppPermissionProtocol>: View
             
             if let usageDescription = permission.usageDescription
             {
-                Text(usageDescription)
+                Text(zhL(usageDescription))
                     .font(.subheadline)
                     .minimumScaleFactor(0.75)
             }

@@ -66,7 +66,7 @@ struct MachOResourceViewer: View {
                     Section(header: Text("Signatures & Certificates (\(x509Certs.count))")) {
                         ForEach(Array(x509Certs.enumerated()), id: \.offset) { index, cert in
                             VStack(alignment: .leading, spacing: 4) {
-                                Text(cert.name)
+                                Text(zhL(cert.name))
                                     .font(.subheadline)
                                     .foregroundColor(.primary)
                                 Text("Serial: \(cert.serialNumber)")
@@ -109,7 +109,7 @@ struct MachOResourceViewer: View {
                                     .font(.caption)
                                     .foregroundColor(.secondary)
                                     .padding(.top, 2)
-                                Text(lib)
+                                Text(zhL(lib))
                                     .font(.system(size: 12, design: .monospaced))
                                     .foregroundColor(.primary)
                             }
@@ -123,7 +123,7 @@ struct MachOResourceViewer: View {
                     Section(header: Text("Segments (\(segs.count))")) {
                         ForEach(segs, id: \.name) { seg in
                             HStack {
-                                Text(seg.name)
+                                Text(zhL(seg.name))
                                     .font(.system(size: 13, design: .monospaced))
                                     .fontWeight(.medium)
                                 Spacer()
@@ -184,7 +184,7 @@ struct MachOResourceViewer: View {
         #else
         .listStyle(GroupedListStyle())
         #endif
-        .navigationTitle(url.lastPathComponent)
+        .navigationTitle(zhL(url.lastPathComponent))
         .onAppear {
             guard !isLoaded else { return }
             isLoaded = true

@@ -166,13 +166,13 @@ struct CertificatesView: View {
                 SwiftUI.Button("OK", role: .cancel) {}
             }
         } message: {
-            Text(viewModel.importSummaryMessage)
+            Text(zhL(viewModel.importSummaryMessage))
         }
         .sheet(isPresented: $viewModel.showFailuresAlert) {
             NavigationView {
                 List {
                     ForEach(viewModel.failedImportsList, id: \.self) { failure in
-                        Text(failure)
+                        Text(zhL(failure))
                             .font(.system(size: 12, design: .monospaced))
                             .foregroundColor(.red)
                     }
@@ -404,7 +404,7 @@ private struct CreateCertificateSheetView: View {
                 ) {
                     Picker("Certificate Type", selection: $selectedCertificateType) {
                         ForEach(viewModel.availableCertificateTypes, id: \.rawValue) { certType in
-                            Text(certType.displayName).tag(certType)
+                            Text(zhL(certType.displayName)).tag(certType)
                         }
                     }
 

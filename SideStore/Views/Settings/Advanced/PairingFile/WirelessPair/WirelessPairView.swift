@@ -71,13 +71,13 @@ struct WirelessPairView: View {
                 
                 // Status Info
                 VStack(spacing: 8) {
-                    Text(viewModel.statusText)
+                    Text(zhL(viewModel.statusText))
                         .font(.title2)
                         .fontWeight(.bold)
                         .multilineTextAlignment(.center)
                     
                     if viewModel.serviceID == nil {
-                        Text(viewModel.subStatusText)
+                        Text(zhL(viewModel.subStatusText))
                             .font(.subheadline)
                             .foregroundColor(.secondary)
                             .multilineTextAlignment(.center)
@@ -303,10 +303,10 @@ struct ConnectionDetailsCard: View {
                     
                     VStack(alignment: .leading, spacing: 0) {
                         VStack(alignment: .leading, spacing: 2) {
-                            Text(label)
+                            Text(zhL(label))
                                 .font(.subheadline)
                                 .foregroundColor(.secondary)
-                            Text(value)
+                            Text(zhL(value))
                                 .font(.subheadline)
                                 .fontWeight(.semibold)
                                 .lineLimit(1)

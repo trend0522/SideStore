@@ -87,7 +87,7 @@ struct DevicesListView: View {
                                             .foregroundColor(.red)
                                             .cornerRadius(6)
                                     }
-                                    Text(device.type.displayName)
+                                    Text(zhL(device.type.displayName))
                                         .font(.caption2)
                                         .padding(.horizontal, 6)
                                         .padding(.vertical, 2)
@@ -98,7 +98,7 @@ struct DevicesListView: View {
                                         .font(.caption)
                                         .foregroundColor(.secondary)
                                 }
-                                Text(device.identifier)
+                                Text(zhL(device.identifier))
                                     .font(.system(.caption, design: .monospaced))
                                     .foregroundColor(.secondary)
                             }

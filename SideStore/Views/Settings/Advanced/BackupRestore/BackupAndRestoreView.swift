@@ -167,7 +167,7 @@ struct BackupAndRestoreView: View {
         .alert(alertTitle, isPresented: $showingMessageAlert) {
             SwiftUI.Button("OK", role: .cancel) {}
         } message: {
-            Text(alertMessage)
+            Text(zhL(alertMessage))
         }
         .sheet(isPresented: Binding<Bool>(
             get: { exportFileURL != nil },

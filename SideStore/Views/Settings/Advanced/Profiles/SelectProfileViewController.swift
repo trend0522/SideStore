@@ -35,11 +35,11 @@ struct ProfileRowItemView: View {
         VStack(alignment: .leading, spacing: 6) {
             HStack(alignment: .top) {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(profile.name)
+                    Text(zhL(profile.name))
                         .font(.headline)
                         .foregroundColor(.primary)
 
-                    Text(profile.bundleIdentifier)
+                    Text(zhL(profile.bundleIdentifier))
                         .font(.caption)
                         .foregroundColor(.secondary)
                 }

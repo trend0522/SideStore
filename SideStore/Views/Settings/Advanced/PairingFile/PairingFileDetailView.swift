@@ -87,7 +87,7 @@ struct PairingFileDetailView: View {
             .padding(.bottom, 32)
         }
         .background(Color(uiColor: .settingsBackground).ignoresSafeArea())
-        .navigationTitle(titleText)
+        .navigationTitle(zhL(titleText))
         #if !os(tvOS)
         .navigationBarTitleDisplayMode(.inline)
         #endif
@@ -125,7 +125,7 @@ struct PairingFileDetailView: View {
         .alert("Invalid Property List", isPresented: $showingInvalidPlistAlert) {
             SwiftUI.Button("OK", role: .cancel) { }
         } message: {
-            Text(invalidPlistMessage)
+            Text(zhL(invalidPlistMessage))
         }
     }
 
@@ -185,7 +185,7 @@ struct PairingFileDetailView: View {
                     .frame(minHeight: 380)
             } else if !rawContent.isEmpty {
                 ScrollView([.horizontal, .vertical]) {
-                    Text(rawContent)
+                    Text(zhL(rawContent))
                         .font(.system(size: 12, weight: .regular, design: .monospaced))
                         .foregroundColor(Color.white.opacity(0.9))
                         .padding(14)
@@ -208,11 +208,11 @@ struct PairingFileDetailView: View {
 
     private func metadataRow(label: String, value: String, valueColor: Color = .white) -> some View {
         HStack {
-            Text(label)
+            Text(zhL(label))
                 .font(.system(size: 15))
                 .foregroundColor(Color.white.opacity(0.7))
             Spacer()
-            Text(value)
+            Text(zhL(value))
                 .font(.system(size: 15, weight: .medium))
                 .foregroundColor(valueColor)
         }

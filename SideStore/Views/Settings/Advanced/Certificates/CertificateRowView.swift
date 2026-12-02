@@ -33,14 +33,14 @@ struct CertificateRowView: View {
                 let displaySerial = viewModel.displaySerial(for: cert)
                 (
                     Text("Serial: ").font(.system(size: 11))
-                    + Text(displaySerial).font(.system(size: 11, design: .monospaced))
+                    + Text(zhL(displaySerial)).font(.system(size: 11, design: .monospaced))
                 )
                 .foregroundColor(.secondary)
                 
                 if let displayIdent = viewModel.displayIdentifier(for: cert) {
                     (
                         Text("ID: ").font(.system(size: 10))
-                        + Text(displayIdent).font(.system(size: 10, design: .monospaced))
+                        + Text(zhL(displayIdent)).font(.system(size: 10, design: .monospaced))
                     )
                     .foregroundColor(.gray)
                 }
@@ -53,7 +53,7 @@ struct CertificateRowView: View {
                     let isHidden = displayReq.contains("•")
                     (
                         Text("Requester: ").font(.system(size: 10))
-                        + Text(displayReq).font(isHidden ? .system(size: 10, design: .monospaced) : .system(size: 10))
+                        + Text(zhL(displayReq)).font(isHidden ? .system(size: 10, design: .monospaced) : .system(size: 10))
                     )
                     .foregroundColor(.secondary)
                 }
@@ -62,7 +62,7 @@ struct CertificateRowView: View {
                     let isHidden = createdBy.contains("•")
                     (
                         Text("Created By: ").font(.system(size: 10))
-                        + Text(createdBy).font(isHidden ? .system(size: 10, design: .monospaced) : .system(size: 10))
+                        + Text(zhL(createdBy)).font(isHidden ? .system(size: 10, design: .monospaced) : .system(size: 10))
                     )
                     .foregroundColor(.secondary)
                 }
@@ -135,20 +135,20 @@ private struct CertBriefInfoView: View {
         Group {
             (
                 Text("Type: ").font(.system(size: 10))
-                + Text(displayType).font(isTypeHidden ? .system(size: 10, design: .monospaced) : .system(size: 10))
+                + Text(zhL(displayType)).font(isTypeHidden ? .system(size: 10, design: .monospaced) : .system(size: 10))
             )
             .foregroundColor(.secondary)
             if let typeName = viewModel.displayCertificateTypeName(for: cert) {
                 let isTypeNameHidden = typeName.contains("•")
                 (
                     Text("Type Name: ").font(.system(size: 10))
-                    + Text(typeName).font(isTypeNameHidden ? .system(size: 10, design: .monospaced) : .system(size: 10))
+                    + Text(zhL(typeName)).font(isTypeNameHidden ? .system(size: 10, design: .monospaced) : .system(size: 10))
                 )
                 .foregroundColor(.secondary)
             }
             (
                 Text("Validity: ").font(.system(size: 10))
-                + Text(displayValidity).font(isValidityHidden ? .system(size: 10, design: .monospaced) : .system(size: 10))
+                + Text(zhL(displayValidity)).font(isValidityHidden ? .system(size: 10, design: .monospaced) : .system(size: 10))
             )
             .foregroundColor(.secondary)
         }
@@ -185,7 +185,7 @@ private struct AdaptiveMenu<Content: View>: View {
         Menu {
             content()
         } label: {
-            Label(title, systemImage: systemImage)
+            Label(zhL(title), systemImage: systemImage)
         }
         #else
         content()

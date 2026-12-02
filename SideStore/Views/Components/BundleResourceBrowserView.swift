@@ -179,10 +179,10 @@ struct BundleItemRow: View {
             }
 
             VStack(alignment: .leading, spacing: 2) {
-                Text(item.name)
+                Text(zhL(item.name))
                     .font(.subheadline)
                     .foregroundColor(.primary)
-                Text(subtitle)
+                Text(zhL(subtitle))
                     .font(.caption)
                     .foregroundColor(.secondary)
             }
@@ -442,10 +442,10 @@ struct FullAppBundleView: View {
             // Header
             Section {
                 VStack(alignment: .leading, spacing: 4) {
-                    Text(displayName)
+                    Text(zhL(displayName))
                         .font(.headline)
                     if let bundleID = infoPlist?["CFBundleIdentifier"] as? String {
-                        Text(bundleID)
+                        Text(zhL(bundleID))
                             .font(.subheadline)
                             .foregroundColor(.secondary)
                     }
@@ -478,7 +478,7 @@ struct FullAppBundleView: View {
                                     .font(.subheadline)
                                     .foregroundColor(.primary)
                                 Spacer()
-                                Text(exec)
+                                Text(zhL(exec))
                                     .font(.subheadline)
                                     .foregroundColor(.secondary)
                             }
@@ -494,7 +494,7 @@ struct FullAppBundleView: View {
                 Section(header: Text("Provisioning Profile")) {
                     NavigationLink(destination: ProvisioningProfileDetailView(profile: profile, certificatesViewModel: certificatesViewModel)) {
                         VStack(alignment: .leading, spacing: 4) {
-                            Text(profile.name)
+                            Text(zhL(profile.name))
                                 .font(.subheadline)
                             Text("UUID: \(profile.uuid.uuidString)")
                                 .font(.caption)
@@ -528,9 +528,9 @@ struct FullAppBundleView: View {
                         let extBundleID = extParser?.bundleIdentifier ?? "Unknown"
                         NavigationLink(destination: BundleInspectorView(bundleURL: extURL, certificatesViewModel: certificatesViewModel)) {
                             VStack(alignment: .leading, spacing: 4) {
-                                Text(extName)
+                                Text(zhL(extName))
                                     .font(.subheadline)
-                                Text(extBundleID)
+                                Text(zhL(extBundleID))
                                     .font(.caption)
                                     .foregroundColor(.secondary)
                             }
@@ -553,7 +553,7 @@ struct FullAppBundleView: View {
         #else
         .listStyle(GroupedListStyle())
         #endif
-        .navigationTitle(displayName)
+        .navigationTitle(zhL(displayName))
         .interactiveDismissDisabled(true)
     }
 
@@ -586,7 +586,7 @@ struct PlistResourceViewer: View {
                 }
             }
         }
-        .navigationTitle(url.lastPathComponent)
+        .navigationTitle(zhL(url.lastPathComponent))
         #if !os(tvOS)
         .navigationBarTitleDisplayMode(.inline)
         #endif
@@ -631,7 +631,7 @@ struct ResourceImageViewer: View {
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
             }
         }
-        .navigationTitle(url.lastPathComponent)
+        .navigationTitle(zhL(url.lastPathComponent))
         #if !os(tvOS)
         .navigationBarTitleDisplayMode(.inline)
         #endif
@@ -739,7 +739,7 @@ struct ProvisioningProfileResourceViewer: View {
                         .padding(.horizontal)
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
-                .navigationTitle(url.lastPathComponent)
+                .navigationTitle(zhL(url.lastPathComponent))
             }
         }
     }

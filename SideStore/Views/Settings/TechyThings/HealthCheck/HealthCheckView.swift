@@ -40,7 +40,7 @@ struct HealthCheckView: View {
                             Text("Action Required")
                                 .font(.title2)
                                 .fontWeight(.bold)
-                            Text(err.localizedDescription)
+                            Text(zhL(err.localizedDescription))
                                 .font(.subheadline)
                                 .foregroundColor(.secondary)
                                 .multilineTextAlignment(.center)
@@ -124,7 +124,7 @@ struct HealthCheckView: View {
                     HStack {
                         Text("Active Protocol")
                         Spacer()
-                        Text(viewModel.activeProtocol)
+                        Text(zhL(viewModel.activeProtocol))
                             .foregroundColor(.secondary)
                     }
                 } else {
@@ -132,7 +132,7 @@ struct HealthCheckView: View {
                     HStack {
                         Text("Active Protocol")
                         Spacer()
-                        Text(viewModel.activeProtocol)
+                        Text(zhL(viewModel.activeProtocol))
                             .foregroundColor(.secondary)
                     }
                 }
@@ -181,9 +181,9 @@ struct DependencyRow: View {
     var body: some View {
         HStack {
             VStack(alignment: .leading, spacing: 4) {
-                Text(title)
+                Text(zhL(title))
                     .font(.body)
-                Text(subtitle)
+                Text(zhL(subtitle))
                     .font(.caption)
                     .foregroundColor(.secondary)
             }
@@ -217,7 +217,7 @@ struct ConfigRow: View {
     
     var body: some View {
         HStack {
-            Text(label)
+            Text(zhL(label))
             Spacer()
             Text(value ?? "N/A")
                 .foregroundColor(.secondary)
@@ -258,10 +258,10 @@ struct InterfaceRow: View {
                     .foregroundColor(.secondary)
                     .frame(width: 36, alignment: .leading)
                 
-                Text(iface.name)
+                Text(zhL(iface.name))
                     .fontWeight(.semibold)
                 
-                Text(iface.type.rawValue)
+                Text(zhL(iface.type.rawValue))
                     .font(.caption)
                     .fontWeight(.medium)
                     .padding(.horizontal, 6)
@@ -280,7 +280,7 @@ struct InterfaceRow: View {
                     .foregroundColor(.secondary)
                     .frame(width: 36, alignment: .leading)
                 
-                Text(ipv4Host)
+                Text(zhL(ipv4Host))
                     .font(.system(.caption, design: .monospaced))
                     .foregroundColor(hasIPv4 ? .primary : .secondary)
                 
@@ -297,7 +297,7 @@ struct InterfaceRow: View {
                     .foregroundColor(.secondary)
                     .frame(width: 36, alignment: .leading)
                 
-                Text(ipv6Address)
+                Text(zhL(ipv6Address))
                     .font(.system(.caption2, design: .monospaced))
                     .foregroundColor(ipv6Address != "N/A" ? .primary : .secondary)
                     .fixedSize(horizontal: false, vertical: true)

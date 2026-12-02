@@ -44,7 +44,7 @@ struct ActiveCertSectionView: View {
                         let displaySerial = viewModel.displayActiveSerial(activeSerial)
                         (
                             Text("SN: ").font(.footnote)
-                            + Text(displaySerial).font(.system(size: 13, design: .monospaced))
+                            + Text(zhL(displaySerial)).font(.system(size: 13, design: .monospaced))
                         )
                         .foregroundColor(.secondary)
                         #if !os(tvOS)

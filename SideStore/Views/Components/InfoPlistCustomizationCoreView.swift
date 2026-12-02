@@ -371,7 +371,7 @@ public struct InfoPlistCustomizationCoreView: View {
                         switchTarget(to: target.id)
                     } label: {
                         HStack {
-                            Text(target.name)
+                            Text(zhL(target.name))
                             if target.id == selectedTargetID {
                                 Image(systemName: "checkmark")
                             }
@@ -382,7 +382,7 @@ public struct InfoPlistCustomizationCoreView: View {
                 HStack(spacing: 8) {
                     VStack(alignment: .leading, spacing: 2) {
                         HStack(spacing: 6) {
-                            Text(currentTarget.name)
+                            Text(zhL(currentTarget.name))
                                 .font(.system(size: 14, weight: .semibold))
                                 .foregroundColor(.primary)
 
@@ -395,7 +395,7 @@ public struct InfoPlistCustomizationCoreView: View {
                                 .foregroundColor(.secondary)
                         }
 
-                        Text(selectedTargetID)
+                        Text(zhL(selectedTargetID))
                             .font(.system(size: 11, design: .monospaced))
                             .foregroundColor(.secondary)
                             .lineLimit(1)
@@ -517,7 +517,7 @@ public struct InfoPlistCustomizationCoreView: View {
                         Text("Bundle Identifier")
                             .font(.caption)
                             .foregroundColor(.secondary)
-                        Text(bundleID)
+                        Text(zhL(bundleID))
                             .font(.system(size: 14, design: .monospaced))
                             .foregroundColor(.secondary)
                             .frame(maxWidth: .infinity, alignment: .leading)
@@ -805,7 +805,7 @@ public struct InfoPlistCustomizationCoreView: View {
         let isExpanded = expandedKeyIDs.contains(item.id)
         return VStack(alignment: .leading, spacing: 6) {
             HStack {
-                Text(item.key)
+                Text(zhL(item.key))
                     .font(.system(size: 13, weight: .medium, design: .monospaced))
                     .foregroundColor(.primary)
                     .lineLimit(isExpanded ? nil : 1)
@@ -820,7 +820,7 @@ public struct InfoPlistCustomizationCoreView: View {
                         }
                     }
                 Spacer()
-                Text(item.type.rawValue)
+                Text(zhL(item.type.rawValue))
                     .font(.system(size: 10, weight: .semibold))
                     .padding(.horizontal, 6)
                     .padding(.vertical, 2)
@@ -904,7 +904,7 @@ public struct InfoPlistCustomizationCoreView: View {
                 Section(header: Text("Value Type")) {
                     Picker("Type", selection: $newKeyType) {
                         ForEach(RawPlistType.allCases) { type in
-                            Text(type.rawValue).tag(type)
+                            Text(zhL(type.rawValue)).tag(type)
                         }
                     }
                     .pickerStyle(.segmented)
@@ -949,7 +949,7 @@ public struct InfoPlistCustomizationCoreView: View {
         HStack(spacing: 5) {
             Image(systemName: icon)
                 .font(.system(size: 11, weight: .semibold))
-            Text(title)
+            Text(zhL(title))
                 .font(.caption)
                 .fontWeight(.semibold)
         }

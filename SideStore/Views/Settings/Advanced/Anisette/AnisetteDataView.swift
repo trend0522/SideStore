@@ -521,7 +521,7 @@ struct AnisetteDataView: View {
                                     }
                                     
                                     ScrollView(.horizontal, showsIndicators: true) {
-                                        Text(viewModel.serverReturnedHeadersJSON)
+                                        Text(zhL(viewModel.serverReturnedHeadersJSON))
                                             .font(.system(size: 11, design: .monospaced))
                                             .foregroundColor(.white)
                                             .padding(10)
@@ -717,7 +717,7 @@ struct AnisetteDataView: View {
     }
     
     private func sectionHeader(_ title: String) -> some View {
-        Text(title)
+        Text(zhL(title))
             .font(.system(size: 13, weight: .semibold))
             .foregroundColor(Color.white.opacity(0.6))
             .padding(.horizontal, 16)
@@ -733,11 +733,11 @@ struct AnisetteDataView: View {
     ) -> some View {
         VStack(alignment: .leading, spacing: 6) {
             HStack {
-                Text(title)
+                Text(zhL(title))
                     .font(.system(size: 15, weight: .bold))
                     .foregroundColor(.white)
                 Spacer()
-                Text(headerKey)
+                Text(zhL(headerKey))
                     .font(.system(size: 11, design: .monospaced))
                     .foregroundColor(Color.white.opacity(0.45))
             }
@@ -752,7 +752,7 @@ struct AnisetteDataView: View {
                     .background(Color.white.opacity(0.06))
                     .cornerRadius(8)
                 #else
-                TextField(placeholder, text: text)
+                TextField(zhL(placeholder), text: text)
                     .font(.system(size: 13, design: .monospaced))
                     .foregroundColor(.white)
                     .padding(8)
@@ -760,7 +760,7 @@ struct AnisetteDataView: View {
                     .cornerRadius(8)
                 #endif
             } else {
-                TextField(placeholder, text: text)
+                TextField(zhL(placeholder), text: text)
                     .font(.system(size: 13, design: .monospaced))
                     .foregroundColor(.white)
                     .autocapitalization(autocapitalization)
@@ -778,15 +778,15 @@ struct AnisetteDataView: View {
         HStack(alignment: .top) {
             VStack(alignment: .leading, spacing: 3) {
                 HStack {
-                    Text(title)
+                    Text(zhL(title))
                         .font(.system(size: 15, weight: .bold))
                         .foregroundColor(.white)
                     Spacer()
-                    Text(headerKey)
+                    Text(zhL(headerKey))
                         .font(.system(size: 11, design: .monospaced))
                         .foregroundColor(Color.white.opacity(0.45))
                 }
-                Text(subtitle)
+                Text(zhL(subtitle))
                     .font(.system(size: 12))
                     .foregroundColor(Color.white.opacity(0.55))
             }

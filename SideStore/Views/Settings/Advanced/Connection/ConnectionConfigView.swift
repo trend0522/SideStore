@@ -363,10 +363,10 @@ struct ConnectionConfigView: View {
         )
 
         return HStack {
-            Text(label)
+            Text(zhL(label))
                 .foregroundColor(editable ? .primary : .gray)
             Spacer()
-            TextField(label, text: proxy)
+            TextField(zhL(label), text: proxy)
                 .multilineTextAlignment(.trailing)
                 .foregroundColor(textColor ?? (editable ? .secondary : .gray))
                 .disabled(!editable)

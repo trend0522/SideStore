@@ -179,7 +179,7 @@ struct BonjourDiscoveryView: View {
     private var domainsList: some View {
         List {
             ForEach(viewModel.processedDomains) { section in
-                Section(header: Text(section.title)) {
+                Section(header: Text(zhL(section.title))) {
                     ForEach(section.items, id: \.self) { domain in
                         NavigationLink {
                             ServiceTypesView(domain: domain, viewModel: viewModel)
@@ -188,7 +188,7 @@ struct BonjourDiscoveryView: View {
                                 Image(systemName: "globe")
                                     .foregroundColor(.accentColor)
                                     .frame(width: 28)
-                                Text(domain)
+                                Text(zhL(domain))
                                     .font(.body)
                             }
                         }
@@ -242,7 +242,7 @@ struct ServiceTypesView: View {
                 serviceTypesList
             }
         }
-        .navigationTitle(domain)
+        .navigationTitle(zhL(domain))
         #if !os(tvOS)
         .navigationBarTitleDisplayMode(.inline)
         #endif
@@ -268,7 +268,7 @@ struct ServiceTypesView: View {
                             SwiftUI.Button {
                                 viewModel.serviceTypeGroupOption = opt
                             } label: {
-                                Label(opt.rawValue, systemImage: viewModel.serviceTypeGroupOption == opt ? "checkmark" : "")
+                                Label(zhL(opt.rawValue), systemImage: viewModel.serviceTypeGroupOption == opt ? "checkmark" : "")
                             }
                         }
                     } label: {
@@ -280,7 +280,7 @@ struct ServiceTypesView: View {
                             SwiftUI.Button {
                                 viewModel.serviceTypeSortOption = opt
                             } label: {
-                                Label(opt.rawValue, systemImage: viewModel.serviceTypeSortOption == opt ? "checkmark" : "")
+                                Label(zhL(opt.rawValue), systemImage: viewModel.serviceTypeSortOption == opt ? "checkmark" : "")
                             }
                         }
                     } label: {
@@ -297,7 +297,7 @@ struct ServiceTypesView: View {
                 }
                 .confirmationDialog("Group By", isPresented: $showGroupDialog) {
                     ForEach(ServiceTypeGroupOption.allCases, id: \.self) { opt in
-                        SwiftUI.Button(opt.rawValue) {
+                        SwiftUI.Button(zhL(opt.rawValue)) {
                             viewModel.serviceTypeGroupOption = opt
                         }
                     }
@@ -310,7 +310,7 @@ struct ServiceTypesView: View {
                 }
                 .confirmationDialog("Sort By", isPresented: $showSortDialog) {
                     ForEach(ServiceTypeSortOption.allCases, id: \.self) { opt in
-                        SwiftUI.Button(opt.rawValue) {
+                        SwiftUI.Button(zhL(opt.rawValue)) {
                             viewModel.serviceTypeSortOption = opt
                         }
                     }
@@ -388,7 +388,7 @@ struct ServiceTypesView: View {
         List {
             ForEach(viewModel.processedServiceTypes) { section in
                 Section(
-                    header: Text(section.title),
+                    header: Text(zhL(section.title)),
                     footer: (section.id == viewModel.processedServiceTypes.last?.id) ? searchingFooter : nil
                 ) {
                     ForEach(section.items) { typeInfo in
@@ -407,15 +407,15 @@ struct ServiceTypesView: View {
                                 
                                 VStack(alignment: .leading, spacing: 2) {
                                     if let friendly = typeInfo.friendlyName {
-                                        Text(friendly)
+                                        Text(zhL(friendly))
                                             .font(.body)
                                             .lineLimit(1)
-                                        Text(typeInfo.rawType)
+                                        Text(zhL(typeInfo.rawType))
                                             .font(.caption)
                                             .foregroundColor(.secondary)
                                             .lineLimit(1)
                                     } else {
-                                        Text(typeInfo.rawType)
+                                        Text(zhL(typeInfo.rawType))
                                             .font(.body)
                                             .lineLimit(1)
                                     }
@@ -514,7 +514,7 @@ struct ServiceInstancesView: View {
                             SwiftUI.Button {
                                 viewModel.instanceGroupOption = opt
                             } label: {
-                                Label(opt.rawValue, systemImage: viewModel.instanceGroupOption == opt ? "checkmark" : "")
+                                Label(zhL(opt.rawValue), systemImage: viewModel.instanceGroupOption == opt ? "checkmark" : "")
                             }
                         }
                     } label: {
@@ -526,7 +526,7 @@ struct ServiceInstancesView: View {
                             SwiftUI.Button {
                                 viewModel.instanceSortOption = opt
                             } label: {
-                                Label(opt.rawValue, systemImage: viewModel.instanceSortOption == opt ? "checkmark" : "")
+                                Label(zhL(opt.rawValue), systemImage: viewModel.instanceSortOption == opt ? "checkmark" : "")
                             }
                         }
                     } label: {
@@ -543,7 +543,7 @@ struct ServiceInstancesView: View {
                 }
                 .confirmationDialog("Group By", isPresented: $showGroupDialog) {
                     ForEach(ServiceInstanceGroupOption.allCases, id: \.self) { opt in
-                        SwiftUI.Button(opt.rawValue) {
+                        SwiftUI.Button(zhL(opt.rawValue)) {
                             viewModel.instanceGroupOption = opt
                         }
                     }
@@ -556,7 +556,7 @@ struct ServiceInstancesView: View {
                 }
                 .confirmationDialog("Sort By", isPresented: $showSortDialog) {
                     ForEach(ServiceInstanceSortOption.allCases, id: \.self) { opt in
-                        SwiftUI.Button(opt.rawValue) {
+                        SwiftUI.Button(zhL(opt.rawValue)) {
                             viewModel.instanceSortOption = opt
                         }
                     }
@@ -634,7 +634,7 @@ struct ServiceInstancesView: View {
         List {
             ForEach(viewModel.processedInstances) { section in
                 Section(
-                    header: Text(section.title),
+                    header: Text(zhL(section.title)),
                     footer: (section.id == viewModel.processedInstances.last?.id) ? searchingFooter : nil
                 ) {
                     ForEach(section.items) { instance in
@@ -646,7 +646,7 @@ struct ServiceInstancesView: View {
                                     .foregroundColor(.accentColor)
                                     .frame(width: 28)
                                 
-                                Text(instance.name)
+                                Text(zhL(instance.name))
                                     .font(.body)
                                     .lineLimit(2)
                             }
@@ -823,7 +823,7 @@ struct ServiceDetailView: View {
             Text("Resolution Failed")
                 .font(.headline)
                 .foregroundColor(.secondary)
-            Text(message)
+            Text(zhL(message))
                 .font(.subheadline)
                 .foregroundColor(.secondary)
                 .multilineTextAlignment(.center)
@@ -862,12 +862,12 @@ struct ServiceDetailView: View {
                         .font(.system(size: 36))
                         .foregroundColor(.accentColor)
                     
-                    Text(resolved.name)
+                    Text(zhL(resolved.name))
                         .font(.headline)
                         .multilineTextAlignment(.center)
                     
                     if let purpose = BonjourDiscoveryManager.friendlyName(for: resolved.type) {
-                        Text(purpose)
+                        Text(zhL(purpose))
                             .font(.caption)
                             .foregroundColor(.secondary)
                             .multilineTextAlignment(.center)
@@ -922,7 +922,7 @@ struct ServiceDetailView: View {
                             Image(systemName: iconForInterfaceType(iface.type))
                                 .foregroundColor(.secondary)
                                 .frame(width: 24)
-                            Text(iface.name)
+                            Text(zhL(iface.name))
                                 .font(.body)
                             Spacer()
                             Text(nameForInterfaceType(iface.type))
@@ -967,10 +967,10 @@ struct ServiceDetailView: View {
                 Section(header: Text("TXT Record (\(resolved.txtRecords.count))")) {
                     ForEach(resolved.txtRecords, id: \.key) { record in
                         VStack(alignment: .leading, spacing: 4) {
-                            Text(record.key)
+                            Text(zhL(record.key))
                                 .font(.subheadline.weight(.semibold))
                                 .foregroundColor(.primary)
-                            Text(record.value)
+                            Text(zhL(record.value))
                                 .font(.system(.caption, design: .monospaced))
                                 .foregroundColor(.secondary)
                                 .lineLimit(nil)
@@ -999,10 +999,10 @@ struct ServiceDetailView: View {
             Section(header: Text("DNS-SD Records")) {
                 ForEach(dnsRecords, id: \.content) { rec in
                     VStack(alignment: .leading, spacing: 4) {
-                        Text(rec.recordType)
+                        Text(zhL(rec.recordType))
                             .font(.caption.weight(.bold))
                             .foregroundColor(.accentColor)
-                        Text(rec.content)
+                        Text(zhL(rec.content))
                             .font(.system(.caption, design: .monospaced))
                             .foregroundColor(.secondary)
                             .lineLimit(nil)
@@ -1120,11 +1120,11 @@ private struct DetailRow: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 2) {
             HStack(spacing: 6) {
-                Text(label)
+                Text(zhL(label))
                     .font(.caption)
                     .foregroundColor(.secondary)
                 if let tag = tag, !tag.isEmpty {
-                    Text(tag)
+                    Text(zhL(tag))
                         .font(.system(size: 10, weight: .semibold, design: .monospaced))
                         .foregroundColor(.secondary)
                         .padding(.horizontal, 6)
@@ -1136,7 +1136,7 @@ private struct DetailRow: View {
                         #endif
                 }
             }
-            Text(value)
+            Text(zhL(value))
                 .font(.body)
                 .lineLimit(nil)
         }

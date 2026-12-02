@@ -107,7 +107,7 @@ struct InfoPlistContainerView: View {
         VStack(spacing: 0) {
             Picker("Visualization Mode", selection: $selectedMode) {
                 ForEach(InfoPlistMode.allCases) { mode in
-                    Text(mode.rawValue).tag(mode)
+                    Text(zhL(mode.rawValue)).tag(mode)
                 }
             }
             .pickerStyle(.segmented)
@@ -139,7 +139,7 @@ struct InfoPlistContainerView: View {
                 }
             }
         }
-        .navigationTitle(title)
+        .navigationTitle(zhL(title))
         #if !os(tvOS)
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
@@ -219,11 +219,11 @@ struct PlistNodeRow: View {
                 }
             } label: {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(node.key)
+                    Text(zhL(node.key))
                         .font(.subheadline)
                         .foregroundColor(.primary)
                         .bold()
-                    Text(node.typeInfo)
+                    Text(zhL(node.typeInfo))
                         .font(.caption)
                         .foregroundColor(.secondary)
                 }
@@ -254,7 +254,7 @@ struct PlistNodeRow: View {
     private var leafRow: some View {
         HStack {
             VStack(alignment: .leading, spacing: 4) {
-                Text(node.key)
+                Text(zhL(node.key))
                     .font(.caption)
                     .foregroundColor(.secondary)
                     .bold()
@@ -354,7 +354,7 @@ struct InfoPlistRawXMLView: View {
                 .padding(.top)
                 
                 if isWrapped {
-                    Text(xmlString)
+                    Text(zhL(xmlString))
                         .font(.system(size: 11, design: .monospaced))
                         .padding()
                         .frame(maxWidth: .infinity, alignment: .leading)
@@ -367,7 +367,7 @@ struct InfoPlistRawXMLView: View {
                         .padding(.horizontal)
                 } else {
                     ScrollView(.horizontal, showsIndicators: true) {
-                        Text(xmlString)
+                        Text(zhL(xmlString))
                             .font(.system(size: 11, design: .monospaced))
                             .padding()
                             #if !os(tvOS)
@@ -445,7 +445,7 @@ struct InfoPlistRawView: View {
                 .padding(.top)
                 
                 if isWrapped {
-                    Text(jsonString)
+                    Text(zhL(jsonString))
                         .font(.system(size: 11, design: .monospaced))
                         .padding()
                         .frame(maxWidth: .infinity, alignment: .leading)
@@ -458,7 +458,7 @@ struct InfoPlistRawView: View {
                         .padding(.horizontal)
                 } else {
                     ScrollView(.horizontal, showsIndicators: true) {
-                        Text(jsonString)
+                        Text(zhL(jsonString))
                             .font(.system(size: 11, design: .monospaced))
                             .padding()
                             #if !os(tvOS)
@@ -623,7 +623,7 @@ struct InfoPlistSemanticView: View {
                             Image(systemName: getBackgroundModeIcon(mode))
                                 .foregroundColor(.accentColor)
                                 .frame(width: 24)
-                            Text(mode)
+                            Text(zhL(mode))
                                 .font(.subheadline)
                             Spacer()
                         }
@@ -636,7 +636,7 @@ struct InfoPlistSemanticView: View {
                 Section(header: Text("Queries Schemes")) {
                     ForEach(queriedSchemes, id: \.self) { scheme in
                         HStack {
-                            Text(scheme)
+                            Text(zhL(scheme))
                                 .font(.subheadline)
                             Spacer()
                         }
@@ -688,11 +688,11 @@ struct SemanticValueRow: View {
     
     var body: some View {
         HStack {
-            Text(label)
+            Text(zhL(label))
                 .font(.subheadline)
                 .foregroundColor(.secondary)
             Spacer()
-            Text(value)
+            Text(zhL(value))
                 .font(.subheadline)
                 .foregroundColor(.primary)
                 .multilineTextAlignment(.trailing)
@@ -717,11 +717,11 @@ struct LocalCopyableDescriptionRow: View {
     
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
-            Text(key)
+            Text(zhL(key))
                 .font(.caption)
                 .foregroundColor(.secondary)
                 .bold()
-            Text(value)
+            Text(zhL(value))
                 .font(.subheadline)
                 .foregroundColor(.primary)
         }
@@ -751,7 +751,7 @@ struct LocalCopyableValueOnlyRow: View {
     
     var body: some View {
         HStack {
-            Text(value)
+            Text(zhL(value))
                 .font(.subheadline)
             Spacer()
         }
@@ -774,7 +774,7 @@ struct CopyableValueRow: View {
     
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
-            Text(key)
+            Text(zhL(key))
                 .font(.caption)
                 .foregroundColor(.secondary)
                 .bold()

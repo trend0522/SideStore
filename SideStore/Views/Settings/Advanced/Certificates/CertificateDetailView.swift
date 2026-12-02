@@ -165,7 +165,7 @@ struct CertificateDetailView: View {
                             .buttonStyle(.plain)
                             #endif
                         }
-                        Text(details.fingerprintSHA1)
+                        Text(zhL(details.fingerprintSHA1))
                             .font(.system(size: 11, design: .monospaced))
                             .foregroundColor(.secondary)
                             #if !os(tvOS)
@@ -198,7 +198,7 @@ struct CertificateDetailView: View {
                             .buttonStyle(.plain)
                             #endif
                         }
-                        Text(details.fingerprintSHA256)
+                        Text(zhL(details.fingerprintSHA256))
                             .font(.system(size: 11, design: .monospaced))
                             .foregroundColor(.secondary)
                             #if !os(tvOS)
@@ -337,11 +337,11 @@ struct CertificateDetailView: View {
     
     private func detailRow(title: String, value: String) -> some View {
         HStack {
-            Text(title)
+            Text(zhL(title))
                 .font(.subheadline)
                 .foregroundColor(.primary)
             Spacer()
-            Text(value)
+            Text(zhL(value))
                 .font(.subheadline)
                 .foregroundColor(.secondary)
                 .multilineTextAlignment(.trailing)
@@ -353,11 +353,11 @@ struct CertificateDetailView: View {
     
     private func detailRowWithCopy(title: String, value: String, isCopied: Binding<Bool>) -> some View {
         HStack {
-            Text(title)
+            Text(zhL(title))
                 .font(.subheadline)
                 .foregroundColor(.primary)
             Spacer()
-            Text(value)
+            Text(zhL(value))
                 .font(.subheadline)
                 .foregroundColor(.secondary)
                 .multilineTextAlignment(.trailing)

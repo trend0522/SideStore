@@ -158,7 +158,7 @@ private struct ProfileRow: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
             HStack {
-                Text(profile.name)
+                Text(zhL(profile.name))
                     .font(.headline)
                 Spacer()
                 if isExpired {
@@ -178,7 +178,7 @@ private struct ProfileRow: View {
 
             HStack {
                 if let bundleID = profile.bundleIdentifier {
-                    Text(bundleID)
+                    Text(zhL(bundleID))
                         .font(.subheadline)
                         .foregroundColor(.secondary)
                 }
@@ -205,7 +205,7 @@ private struct ProfileRow: View {
                 }
             }
 
-            Text(profile.uuid.uuidString)
+            Text(zhL(profile.uuid.uuidString))
                 .font(.system(.caption2, design: .monospaced))
                 .foregroundColor(.secondary.opacity(0.8))
         }

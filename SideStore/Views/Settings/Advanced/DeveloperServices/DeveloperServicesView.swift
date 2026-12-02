@@ -28,7 +28,7 @@ struct DeveloperServicesView: View {
                                 .foregroundColor(.accentColor)
 
                             VStack(alignment: .leading, spacing: 2) {
-                                Text(team.name)
+                                Text(zhL(team.name))
                                     .font(.headline)
                                 Text("Team ID: \(team.identifier)")
                                     .font(.subheadline)
@@ -37,7 +37,7 @@ struct DeveloperServicesView: View {
 
                             Spacer()
 
-                            Text(team.type.displayName)
+                            Text(zhL(team.type.displayName))
                                 .font(.caption)
                                 .padding(.horizontal, 8)
                                 .padding(.vertical, 4)
@@ -202,7 +202,7 @@ struct DeveloperServicesToastView: View {
         VStack {
             Spacer()
             if isShowing {
-                Text(message)
+                Text(zhL(message))
                     .font(.subheadline)
                     .padding(.horizontal, 16)
                     .padding(.vertical, 10)

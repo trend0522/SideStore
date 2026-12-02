@@ -184,10 +184,10 @@ struct ProfilePortalDetailView: View {
                         } label: {
                             HStack {
                                 VStack(alignment: .leading, spacing: 2) {
-                                    Text(device.name)
+                                    Text(zhL(device.name))
                                         .font(.subheadline)
                                         .foregroundColor(.primary)
-                                    Text(device.identifier)
+                                    Text(zhL(device.identifier))
                                         .font(.caption2)
                                         .foregroundColor(.secondary)
                                 }
@@ -298,7 +298,7 @@ struct ProfilePortalDetailView: View {
         #else
         .listStyle(GroupedListStyle())
         #endif
-        .navigationTitle(profile.name)
+        .navigationTitle(zhL(profile.name))
         .refreshable {
             await viewModel.fetchProfiles(presentingViewController: presentingViewController, isPullToRefresh: true)
         }

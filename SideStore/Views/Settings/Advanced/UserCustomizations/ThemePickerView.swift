@@ -173,14 +173,14 @@ struct ThemePickerView: View {
                                 .stroke(Color.white.opacity(0.3), lineWidth: 1)
                         )
 
-                    Text(preset.name)
+                    Text(zhL(preset.name))
                         .font(.system(size: 16, weight: .semibold))
                         .foregroundColor(.white)
                         .padding(.leading, 8)
 
                     Spacer()
 
-                    Text(preset.hex)
+                    Text(zhL(preset.hex))
                         .font(.system(size: 14, design: .monospaced))
                         .foregroundColor(Color.white.opacity(0.6))
 
@@ -251,11 +251,11 @@ struct ThemePickerView: View {
 
     private func metricRow(label: String, value: String) -> some View {
         HStack {
-            Text(label)
+            Text(zhL(label))
                 .font(.system(size: 15, weight: .medium))
                 .foregroundColor(Color.white.opacity(0.8))
             Spacer()
-            Text(value)
+            Text(zhL(value))
                 .font(.system(size: 15, weight: .semibold, design: .monospaced))
                 .foregroundColor(.white)
         }

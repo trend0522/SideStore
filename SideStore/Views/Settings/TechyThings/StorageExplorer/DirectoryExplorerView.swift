@@ -111,7 +111,7 @@ public struct DirectoryExplorerView: View {
                 BottomInformationBarView(viewModel: viewModel, clipboard: clipboard, folderSummaryString: folderSummaryString)
             }
         }
-        .navigationTitle(viewModel.currentURL.lastPathComponent)
+        .navigationTitle(zhL(viewModel.currentURL.lastPathComponent))
         #if !os(tvOS)
         .navigationBarTitleDisplayMode(.inline)
         #endif
@@ -193,7 +193,7 @@ public struct DirectoryExplorerView: View {
         case .error(let message):
             return Alert(
                 title: Text("Storage Explorer Error"),
-                message: Text(message),
+                message: Text(zhL(message)),
                 dismissButton: .default(Text("OK"))
             )
         }
@@ -333,7 +333,7 @@ private struct SelectionActionBarView: View {
                     viewModel.selectedURLs = allFilteredURLs
                 }
             } label: {
-                Text(selectTitle)
+                Text(zhL(selectTitle))
                     .font(.caption.bold())
                     .lineLimit(1)
             }
@@ -345,7 +345,7 @@ private struct SelectionActionBarView: View {
                     viewModel.copySelectedToClipboard()
                 }
             } label: {
-                Label(copyTitle, systemImage: "doc.on.doc")
+                Label(zhL(copyTitle), systemImage: "doc.on.doc")
                     .font(.caption.bold())
                     .lineLimit(1)
             }
@@ -364,7 +364,7 @@ private struct SelectionActionBarView: View {
                     viewModel.activeAlert = .bulkRename
                 }
             } label: {
-                Label(renameTitle, systemImage: "pencil")
+                Label(zhL(renameTitle), systemImage: "pencil")
                     .font(.caption.bold())
                     .lineLimit(1)
             }
@@ -378,7 +378,7 @@ private struct SelectionActionBarView: View {
                     viewModel.activeAlert = .confirmBulkDelete
                 }
             } label: {
-                Label(deleteTitle, systemImage: "trash")
+                Label(zhL(deleteTitle), systemImage: "trash")
                     .font(.caption.bold())
                     .lineLimit(1)
             }
@@ -424,7 +424,7 @@ private struct BottomInformationBarView: View {
     var body: some View {
         HStack {
             VStack(alignment: .leading, spacing: 2) {
-                Text(folderSummaryString)
+                Text(zhL(folderSummaryString))
                     .font(.caption)
                     .foregroundColor(.primary)
                 Text("Available Space: \(freeDiskSpaceString)")
@@ -437,7 +437,7 @@ private struct BottomInformationBarView: View {
                 SwiftUI.Button {
                     viewModel.pasteCopiedItems()
                 } label: {
-                    Label(pasteLabelText, systemImage: "doc.on.clipboard")
+                    Label(zhL(pasteLabelText), systemImage: "doc.on.clipboard")
                         .font(.caption.bold())
                 }
                 .buttonStyle(.borderedProminent)
@@ -507,7 +507,7 @@ private struct TrailingToolbarMenuView: View {
                         if sortOption == option {
                             Label("\(option.rawValue) (\(sortAscending ? "Ascending" : "Descending"))", systemImage: sortAscending ? "arrow.up" : "arrow.down")
                         } else {
-                            Text(option.rawValue)
+                            Text(zhL(option.rawValue))
                         }
                     }
                 }
@@ -626,7 +626,7 @@ private struct EmptyAreaContextMenuView: View {
             SwiftUI.Button {
                 viewModel.pasteCopiedItems()
             } label: {
-                Label(pasteLabelText, systemImage: "doc.on.clipboard")
+                Label(zhL(pasteLabelText), systemImage: "doc.on.clipboard")
             }
         }
     }
@@ -654,12 +654,12 @@ private struct ItemRow: View {
             
             VStack(alignment: .leading, spacing: 2) {
                 if isTextWrapEnabled {
-                    Text(item.name)
+                    Text(zhL(item.name))
                         .font(.body)
                         .lineLimit(nil)
                         .fixedSize(horizontal: false, vertical: true)
                 } else {
-                    Text(item.name)
+                    Text(zhL(item.name))
                         .font(.body)
                         .lineLimit(1)
                 }
@@ -668,11 +668,11 @@ private struct ItemRow: View {
                     if item.isDirectory {
                         Text("\(item.itemCount) items")
                         Text("•")
-                        Text(item.formattedSize)
+                        Text(zhL(item.formattedSize))
                     } else {
-                        Text(item.formattedSize)
+                        Text(zhL(item.formattedSize))
                         Text("•")
-                        Text(item.formattedDate)
+                        Text(zhL(item.formattedDate))
                     }
                 }
                 .font(.caption)

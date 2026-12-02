@@ -118,7 +118,7 @@ private struct CertGroupHeaderView: View {
 
     var body: some View {
         HStack(spacing: 12) {
-            Text(headerTitle)
+            Text(zhL(headerTitle))
             Spacer()
             #if !os(tvOS)
             Menu {
@@ -130,7 +130,7 @@ private struct CertGroupHeaderView: View {
                         if viewModel.currentSort == option {
                             Label("\(option.rawValue) \(viewModel.isAscending ? "↑" : "↓")", systemImage: "checkmark")
                         } else {
-                            Text(option.rawValue)
+                            Text(zhL(option.rawValue))
                         }
                     }
                 }
@@ -140,7 +140,7 @@ private struct CertGroupHeaderView: View {
             Menu {
                 Picker("Group By", selection: $viewModel.currentGroup) {
                     ForEach(GroupOption.allCases) { option in
-                        Text(option.rawValue).tag(option)
+                        Text(zhL(option.rawValue)).tag(option)
                     }
                 }
             } label: {
@@ -167,7 +167,7 @@ private struct CertGroupHeaderView: View {
             }
             .confirmationDialog("Group Certificates", isPresented: $showGroupDialog) {
                 ForEach(GroupOption.allCases) { option in
-                    SwiftUI.Button(option.rawValue) {
+                    SwiftUI.Button(zhL(option.rawValue)) {
                         viewModel.currentGroup = option
                     }
                 }

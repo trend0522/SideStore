@@ -84,7 +84,7 @@ struct CreateManualProfileView: View {
 
                     Picker("Profile Type", selection: $selectedProfileType) {
                         ForEach(availableProfileTypes, id: \.rawValue) { type in
-                            Text(type.displayName).tag(type)
+                            Text(zhL(type.displayName)).tag(type)
                         }
                     }
                     .onChange(of: selectedProfileType) { newType in
@@ -213,9 +213,9 @@ struct CreateManualProfileView: View {
                                     } label: {
                                         HStack {
                                             VStack(alignment: .leading, spacing: 2) {
-                                                Text(device.name)
+                                                Text(zhL(device.name))
                                                     .font(.subheadline)
-                                                Text(device.identifier)
+                                                Text(zhL(device.identifier))
                                                     .font(.caption2)
                                                     .foregroundColor(.secondary)
                                             }

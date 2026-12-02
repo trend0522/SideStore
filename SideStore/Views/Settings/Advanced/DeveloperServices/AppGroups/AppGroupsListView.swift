@@ -68,7 +68,7 @@ struct AppGroupsListView: View {
                                         .font(.caption)
                                         .foregroundColor(.secondary)
                                 }
-                                Text(group.groupIdentifier)
+                                Text(zhL(group.groupIdentifier))
                                     .font(.subheadline)
                                     .foregroundColor(.secondary)
                                 HStack {
@@ -185,7 +185,7 @@ struct AppGroupsListView: View {
                     }
 
                     Section(header: Text("Identifier")) {
-                        Text(group.groupIdentifier)
+                        Text(zhL(group.groupIdentifier))
                             .foregroundColor(.secondary)
                     }
 

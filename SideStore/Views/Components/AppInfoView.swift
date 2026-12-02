@@ -95,9 +95,9 @@ struct AppInfoView: View {
                         AppIconView(installedApp: installedApp)
                         
                         VStack(alignment: .leading, spacing: 4) {
-                            Text(installedApp.name)
+                            Text(zhL(installedApp.name))
                                 .font(.headline)
-                            Text(installedApp.bundleIdentifier)
+                            Text(zhL(installedApp.bundleIdentifier))
                                 .font(.subheadline)
                                 .foregroundColor(.secondary)
                             
@@ -134,7 +134,7 @@ struct AppInfoView: View {
                                         .font(.subheadline)
                                         .foregroundColor(.primary)
                                     Spacer()
-                                    Text(execName)
+                                    Text(zhL(execName))
                                         .font(.subheadline)
                                         .foregroundColor(.secondary)
                                 }
@@ -163,7 +163,7 @@ struct AppInfoView: View {
                         if let profile = provisioningProfile {
                             NavigationLink(destination: ProvisioningProfileDetailView(profile: profile, profileURL: activeProfileURL, certificatesViewModel: certificatesViewModel)) {
                                 VStack(alignment: .leading, spacing: 4) {
-                                    Text(profile.name)
+                                    Text(zhL(profile.name))
                                         .font(.subheadline)
                                     Text("UUID: \(profile.uuid.uuidString)")
                                         .font(.caption)
@@ -269,9 +269,9 @@ struct AppInfoView: View {
                         ForEach(Array(installedApp.appExtensions), id: \.bundleIdentifier) { ext in
                             NavigationLink(destination: ExtensionInfoView(appExtension: ext, parentAppURL: appBundleURL, certificatesViewModel: certificatesViewModel)) {
                                 VStack(alignment: .leading, spacing: 4) {
-                                    Text(ext.name)
+                                    Text(zhL(ext.name))
                                         .font(.subheadline)
-                                    Text(ext.bundleIdentifier)
+                                    Text(zhL(ext.bundleIdentifier))
                                         .font(.caption)
                                         .foregroundColor(.secondary)
                                 }
@@ -361,7 +361,7 @@ struct ProvisioningProfileDetailView: View {
                     ForEach(profile.certificates, id: \.serialNumber) { cert in
                         NavigationLink(destination: CertificateDetailView(certificate: cert, viewModel: certificatesViewModel)) {
                             VStack(alignment: .leading, spacing: 4) {
-                                Text(cert.name)
+                                Text(zhL(cert.name))
                                     .font(.subheadline)
                                 Text("Serial: \(cert.serialNumber)")
                                     .font(.caption)
@@ -462,11 +462,11 @@ struct InfoRow: View {
     
     var body: some View {
         HStack {
-            Text(label)
+            Text(zhL(label))
                 .font(.subheadline)
                 .foregroundColor(.secondary)
             Spacer()
-            Text(value)
+            Text(zhL(value))
                 .font(.subheadline)
                 .foregroundColor(valueColor)
                 .multilineTextAlignment(.trailing)
@@ -481,11 +481,11 @@ struct ProfileInfoRow: View {
     
     var body: some View {
         HStack {
-            Text(label)
+            Text(zhL(label))
                 .font(.subheadline)
                 .foregroundColor(.secondary)
             Spacer()
-            Text(value)
+            Text(zhL(value))
                 .font(.subheadline)
                 .foregroundColor(valueColor)
                 .multilineTextAlignment(.trailing)
@@ -508,7 +508,7 @@ struct EntitlementRow: View {
     
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
-            Text(key)
+            Text(zhL(key))
                 .font(.subheadline)
                 .foregroundColor(.secondary)
                 .bold()
@@ -552,7 +552,7 @@ struct DeviceIDsView: View {
     var body: some View {
         List(devices, id: \.self) { udid in
             HStack {
-                Text(udid)
+                Text(zhL(udid))
                     .font(.system(.body, design: .monospaced))
                 #if !os(tvOS)
                 Spacer()
@@ -692,7 +692,7 @@ struct ExtensionInfoView: View {
                                     .font(.subheadline)
                                     .foregroundColor(.primary)
                                 Spacer()
-                                Text(exec)
+                                Text(zhL(exec))
                                     .font(.subheadline)
                                     .foregroundColor(.secondary)
                             }
@@ -726,7 +726,7 @@ struct ExtensionInfoView: View {
                     if let profile = provisioningProfile {
                         NavigationLink(destination: ProvisioningProfileDetailView(profile: profile, profileURL: activeProfileURL, certificatesViewModel: certificatesViewModel)) {
                             VStack(alignment: .leading, spacing: 4) {
-                                Text(profile.name)
+                                Text(zhL(profile.name))
                                     .font(.subheadline)
                                 Text("UUID: \(profile.uuid.uuidString)")
                                     .font(.caption)
@@ -840,9 +840,9 @@ struct ExtensionInfoView: View {
                         let subBundleID = subParser?.bundleIdentifier ?? "Unknown"
                         NavigationLink(destination: BundleInspectorView(bundleURL: subURL, certificatesViewModel: certificatesViewModel)) {
                             VStack(alignment: .leading, spacing: 4) {
-                                Text(subName)
+                                Text(zhL(subName))
                                     .font(.subheadline)
-                                Text(subBundleID)
+                                Text(zhL(subBundleID))
                                     .font(.caption)
                                     .foregroundColor(.secondary)
                             }
@@ -859,7 +859,7 @@ struct ExtensionInfoView: View {
         #else
         .listStyle(GroupedListStyle())
         #endif
-        .navigationTitle(appExtension.name)
+        .navigationTitle(zhL(appExtension.name))
         .interactiveDismissDisabled(true)
     }
 
@@ -930,7 +930,7 @@ struct BundleInspectorView: View {
                                     .font(.subheadline)
                                     .foregroundColor(.primary)
                                 Spacer()
-                                Text(execName)
+                                Text(zhL(execName))
                                     .font(.subheadline)
                                     .foregroundColor(.secondary)
                             }
@@ -948,7 +948,7 @@ struct BundleInspectorView: View {
                 Section(header: Text("Provisioning Profile")) {
                     NavigationLink(destination: ProvisioningProfileDetailView(profile: profile, profileURL: bundleURL.appendingPathComponent("embedded.mobileprovision"), certificatesViewModel: certificatesViewModel)) {
                         VStack(alignment: .leading, spacing: 4) {
-                            Text(profile.name)
+                            Text(zhL(profile.name))
                                 .font(.subheadline)
                             Text("UUID: \(profile.uuid.uuidString)")
                                 .font(.caption)
@@ -980,9 +980,9 @@ struct BundleInspectorView: View {
                         let subBundleID = subParser?.bundleIdentifier ?? "Unknown"
                         NavigationLink(destination: BundleInspectorView(bundleURL: subURL, certificatesViewModel: certificatesViewModel)) {
                             VStack(alignment: .leading, spacing: 4) {
-                                Text(subName)
+                                Text(zhL(subName))
                                     .font(.subheadline)
-                                Text(subBundleID)
+                                Text(zhL(subBundleID))
                                     .font(.caption)
                                     .foregroundColor(.secondary)
                             }
@@ -1005,7 +1005,7 @@ struct BundleInspectorView: View {
         #else
         .listStyle(GroupedListStyle())
         #endif
-        .navigationTitle(displayName)
+        .navigationTitle(zhL(displayName))
         .interactiveDismissDisabled(true)
     }
 
@@ -1028,7 +1028,7 @@ struct AppInfoToastView: View {
         VStack {
             Spacer()
             if isShowing {
-                Text(message)
+                Text(zhL(message))
                     .font(.subheadline)
                     .padding()
                     .background(Color.black.opacity(0.85))

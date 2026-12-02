@@ -1,0 +1,2405 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>**Settings -&gt; apps -&gt; SideStore -&gt; LocalNetworkAccess = toggle on**</key>
+	<string>**設定 -&gt; App -&gt; SideStore -&gt; 區域網路存取 = 開啟**</string>
+	<key>1 day</key>
+	<string>1 天</string>
+	<key>6-digit PIN</key>
+	<string>6 位數 PIN</string>
+	<key>7 DAYS</key>
+	<string>7 天</string>
+	<key>ACCOUNT</key>
+	<string>帳號</string>
+	<key>ACCOUNT MANAGEMENT</key>
+	<string>帳號管理</string>
+	<key>ACCOUNT, CERTIFICATE, &amp; PAIRING DATA</key>
+	<string>帳號、憑證與配對資料</string>
+	<key>ADVANCED SETTINGS</key>
+	<string>進階設定</string>
+	<key>ANISETTE</key>
+	<string>Anisette</string>
+	<key>APP VERIFICATION</key>
+	<string>App 驗證</string>
+	<key>APPEARANCE &amp; THEMES</key>
+	<string>外觀與主題</string>
+	<key>APPLE AUTH (IDMSA)</key>
+	<string>Apple驗證(IDMSA)</string>
+	<key>About</key>
+	<string>關於</string>
+	<key>Accept IPv6 Config</key>
+	<string>接受IPv6設定</string>
+	<key>Access WiFi Information</key>
+	<string>存取Wi-Fi資訊</string>
+	<key>Account Imported</key>
+	<string>帳號已匯入</string>
+	<key>Account Repair Required</key>
+	<string>帳號需要修復</string>
+	<key>Action Required</key>
+	<string>需要處理</string>
+	<key>Actions</key>
+	<string>動作</string>
+	<key>Activate</key>
+	<string>啟用</string>
+	<key>Activate %@</key>
+	<string>啟用%@</string>
+	<key>Activate %@ Failed</key>
+	<string>啟用%@失敗</string>
+	<key>Active</key>
+	<string>使用中</string>
+	<key>Active Apps</key>
+	<string>啟用App</string>
+	<key>Active Global</key>
+	<string>全域啟用</string>
+	<key>Active Local Certificate</key>
+	<string>使用中的本機憑證</string>
+	<key>Active Network Interfaces</key>
+	<string>使用中的網路介面</string>
+	<key>Active Protocol</key>
+	<string>使用中的協定</string>
+	<key>Active Signing Certificate</key>
+	<string>使用中的簽署憑證</string>
+	<key>Active Theme Accent</key>
+	<string>目前主題強調色</string>
+	<key>Add</key>
+	<string>新增</string>
+	<key>Add Custom Certificate ID</key>
+	<string>新增自訂憑證 ID</string>
+	<key>Add Custom Device ID / UDID</key>
+	<string>新增自訂裝置 ID / UDID</string>
+	<key>Add More Sources!</key>
+	<string>加入來源!</string>
+	<key>Add PEM Key</key>
+	<string>新增 PEM 金鑰</string>
+	<key>Add Private Key</key>
+	<string>新增私密金鑰</string>
+	<key>Add Source</key>
+	<string>新增來源</string>
+	<key>Add pKey (.der)</key>
+	<string>新增 pKey（.der）</string>
+	<key>Add pKey (.pem)</key>
+	<string>新增 pKey（.pem）</string>
+	<key>Additional Permissions</key>
+	<string>其他權限</string>
+	<key>Address unavailable</key>
+	<string>無法取得位址</string>
+	<key>Advanced / Custom Keys</key>
+	<string>進階 / 自訂金鑰</string>
+	<key>Advertising server...</key>
+	<string>廣告伺服器...</string>
+	<key>AirPort Base Station</key>
+	<string>AirPort基地台</string>
+	<key>All Apps</key>
+	<string>所有 App</string>
+	<key>All Certificates</key>
+	<string>所有憑證</string>
+	<key>All News</key>
+	<string>所有新聞</string>
+	<key>All apps have been refreshed.</key>
+	<string>已重整所有App。</string>
+	<key>Allow Siri To Refresh Apps…</key>
+	<string>允許 Siri 重整 App…</string>
+	<key>Almost there…</key>
+	<string>快完成了…</string>
+	<key>AltServer could not be found.</key>
+	<string>找不到AltServer。</string>
+	<key>AltStore Installed App</key>
+	<string>AltStore已安裝App</string>
+	<key>Amazon Alexa Service</key>
+	<string>Amazon Alexa</string>
+	<key>An unknown error occured.</key>
+	<string>發生未知錯誤。</string>
+	<key>An unknown error occurred.</key>
+	<string>發生未知錯誤。</string>
+	<key>Android Debug Bridge (ADB)</key>
+	<string>Android偵錯(ADB)</string>
+	<key>Anisette Client Configuration</key>
+	<string>Anisette 用戶端設定</string>
+	<key>Anisette Servers</key>
+	<string>Anisette 伺服器</string>
+	<key>App Backups Directory</key>
+	<string>App備份目錄</string>
+	<key>App Bundle ID</key>
+	<string>App套件ID</string>
+	<key>App Contains Extensions</key>
+	<string>App包含Extension</string>
+	<key>App Details</key>
+	<string>App 詳細資訊</string>
+	<key>App Extensions</key>
+	<string>App 延伸功能</string>
+	<key>App File Size Check</key>
+	<string>App大小檢查</string>
+	<key>App Group</key>
+	<string>App群組</string>
+	<key>App Group Details</key>
+	<string>App 群組詳細資訊</string>
+	<key>App Group Discrepancy</key>
+	<string>App群組不符</string>
+	<key>App Groups</key>
+	<string>App 群組</string>
+	<key>App Groups enable data sharing across multiple apps and extensions within the same developer team. Tap a group to edit its name or delete it.</key>
+	<string>App 群組可讓同一開發者團隊內的多個 App 與延伸功能共享資料。點一下群組即可編輯名稱或刪除。</string>
+	<key>App ID (Identifier)</key>
+	<string>App已用空間:</string>
+	<key>App ID Association</key>
+	<string>App ID 關聯</string>
+	<key>App ID Details</key>
+	<string>App ID詳細</string>
+	<key>App ID ID</key>
+	<string>App ID 的 ID</string>
+	<key>App ID Identifier (e.g. R7V954WR9W)</key>
+	<string>App ID 識別碼（例如 R7V954WR9W）</string>
+	<key>App ID Information</key>
+	<string>App ID 資訊</string>
+	<key>App ID Key</key>
+	<string>App ID鍵</string>
+	<key>App ID Metadata</key>
+	<string>App ID 中繼資料</string>
+	<key>App IDs</key>
+	<string>App ID</string>
+	<key>App Name</key>
+	<string>App 名稱</string>
+	<key>App Refresh Tip</key>
+	<string>重整提示</string>
+	<key>App Status</key>
+	<string>App狀態</string>
+	<key>App Storage Containers</key>
+	<string>App 儲存容器</string>
+	<key>App Storage Used:</key>
+	<string>App 已使用空間：</string>
+	<key>App Version Check</key>
+	<string>App ID識別碼</string>
+	<key>AppID Customization</key>
+	<string>自訂AppID</string>
+	<key>Append Team ID</key>
+	<string>附加團隊ID</string>
+	<key>Apple CoreDevice Debug Service</key>
+	<string>Apple偵錯服務</string>
+	<key>Apple Devices</key>
+	<string>Apple裝置</string>
+	<key>Apple Devices (Recommended)</key>
+	<string>Apple裝置(建議)</string>
+	<key>Apple Filing Protocol (AFP)</key>
+	<string>Apple檔案協定AFP</string>
+	<key>Apple ID Password</key>
+	<string>Apple ID 密碼</string>
+	<key>Apple Mobile Device v1 (Wi-Fi Sync)</key>
+	<string>Apple行動裝置v1(Wi-Fi)</string>
+	<key>Apple Mobile Device v2</key>
+	<string>Apple行動裝置v2</string>
+	<key>Apple QUIC Service</key>
+	<string>Apple QUIC服務</string>
+	<key>Apple Remote Desktop</key>
+	<string>Apple遠端桌面</string>
+	<key>Apple Sidecar</key>
+	<string>Sidecar</string>
+	<key>Apple TV 4K (1st gen)</key>
+	<string>Apple TV 4K(第1代)</string>
+	<key>Apple TV 4K (2nd gen)</key>
+	<string>Apple TV 4K(第2代)</string>
+	<key>Apple TV 4K (3rd gen)</key>
+	<string>Apple TV 4K(第3代)</string>
+	<key>Apple TV Companion Remote Protocol</key>
+	<string>Apple TV遙控協定</string>
+	<key>Apps Refresh Automatically</key>
+	<string>App 會自動重整</string>
+	<key>Apps are refreshed in the background while you are on SideStore VPN!</key>
+	<string>連上 SideStore VPN 時，App 會在背景自動重整！</string>
+	<key>Are you sure you want to clear all existing refresh attempt entries?</key>
+	<string>確定要清除所有現有的重整嘗試紀錄嗎？</string>
+	<key>Are you sure you want to deactivate the active signing certificate locally?</key>
+	<string>確定要在本機停用目前的簽署憑證嗎？</string>
+	<key>Are you sure you want to delete this certificate locally? This will remove it from the cached local store.</key>
+	<string>確定要在本機刪除此憑證嗎？這會將其從本機快取中移除。</string>
+	<key>Associated App Groups</key>
+	<string>關聯的 App 群組</string>
+	<key>Associated Domains</key>
+	<string>關聯網域</string>
+	<key>At least one app</key>
+	<string>至少一個App</string>
+	<key>Auto (Bonjour mDNS)</key>
+	<string>自動(Bonjour)</string>
+	<key>Auto Discovered from network</key>
+	<string>從網路自動探索</string>
+	<key>Auto-Fix AppGroup IDs</key>
+	<string>自動修正AppGroup</string>
+	<key>AutoFill Credential Provider</key>
+	<string>自動填寫憑證提供者</string>
+	<key>Available Servers</key>
+	<string>可用伺服器</string>
+	<key>Available Servers (OFFLINE)</key>
+	<string>可用伺服器（離線）</string>
+	<key>Available Space:</key>
+	<string>可用空間：</string>
+	<key>BETA TESTING</key>
+	<string>測試版</string>
+	<key>Back Up %@</key>
+	<string>備份%@</string>
+	<key>Background Modes</key>
+	<string>背景模式</string>
+	<key>Background Refresh</key>
+	<string>背景重整</string>
+	<key>Background Refresh Apps</key>
+	<string>背景重整App</string>
+	<key>Backup %@ Failed</key>
+	<string>備份%@失敗</string>
+	<key>Backup &amp; Restore</key>
+	<string>備份與回復</string>
+	<key>Backup App Data</key>
+	<string>備份App資料</string>
+	<key>Backup Error</key>
+	<string>備份錯誤</string>
+	<key>Backup imported successfully to:</key>
+	<string>備份已成功匯入至：</string>
+	<key>Become a patron!</key>
+	<string>成為贊助者！</string>
+	<key>Beta Updates Track</key>
+	<string>Beta 更新管道</string>
+	<key>Binary Summary</key>
+	<string>二進位檔摘要</string>
+	<key>Bind Port</key>
+	<string>綁定埠</string>
+	<key>Browsable Domains</key>
+	<string>可瀏覽網域</string>
+	<key>Browse</key>
+	<string>瀏覽</string>
+	<key>Browse Bundle Contents</key>
+	<string>瀏覽套件內容</string>
+	<key>Browse and download apps directly from SideStore.</key>
+	<string>直接從 SideStore 瀏覽並下載 App。</string>
+	<key>Build </key>
+	<string>版號</string>
+	<key>Bundle Contents</key>
+	<string>套件內容</string>
+	<key>Bundle ID</key>
+	<string>套件ID</string>
+	<key>Bundle ID Mismatch</key>
+	<string>套件ID不符</string>
+	<key>Bundle ID must match reverse-DNS format (e.g. com.example.myapp).</key>
+	<string>Bundle ID 必須符合反向 DNS 格式（例如 com.example.myapp）。</string>
+	<key>Bundle Identifier</key>
+	<string>Bundle 識別碼</string>
+	<key>Bundle Identifier Check</key>
+	<string>套件識別碼檢查</string>
+	<key>Bundle Metadata</key>
+	<string>套件中繼資料</string>
+	<key>COLOR SELECTION &amp; WHEEL</key>
+	<string>顏色選擇與色輪</string>
+	<key>CONFIGURED ENDPOINT</key>
+	<string>已設定的端點</string>
+	<key>CONNECTION CONFIG</key>
+	<string>連線設定</string>
+	<key>Cache App</key>
+	<string>快取App</string>
+	<key>Cache Management</key>
+	<string>快取管理</string>
+	<key>Cached unzipped app bundles stored in SideStore's private container. These are used during automatic background refreshes and resigns.</key>
+	<string>儲存在 SideStore 私有容器中、已解壓縮的 App 套件快取。這些會在背景自動重整與重新簽署時使用。</string>
+	<key>Call Again</key>
+	<string>重撥</string>
+	<key>Cancel</key>
+	<string>取消</string>
+	<key>Cancel All</key>
+	<string>全部取消</string>
+	<key>Cannot Activate More than 3 Apps</key>
+	<string>最多僅能啟用3個App</string>
+	<key>Cannot Send Mail</key>
+	<string>無法寄信</string>
+	<key>Catalog File</key>
+	<string>目錄檔案</string>
+	<key>Cellular Refresh</key>
+	<string>行動重整</string>
+	<key>Certificate Details</key>
+	<string>憑證詳細資訊</string>
+	<key>Certificate ID</key>
+	<string>憑證ID</string>
+	<key>Certificate Information</key>
+	<string>憑證資訊</string>
+	<key>Certificate Management</key>
+	<string>憑證管理</string>
+	<key>Certificate PEM Data</key>
+	<string>憑證 PEM 資料</string>
+	<key>Certificate Password</key>
+	<string>憑證密碼</string>
+	<key>Certificate Serial</key>
+	<string>憑證序號</string>
+	<key>Certificate Type</key>
+	<string>憑證類型</string>
+	<key>Certificate deleted locally.</key>
+	<string>憑證已從本機刪除。</string>
+	<key>Certificate import completed.</key>
+	<string>憑證匯入完成。</string>
+	<key>Certificate revoked successfully.</key>
+	<string>憑證已成功撤銷。</string>
+	<key>Certificates</key>
+	<string>憑證</string>
+	<key>Certificates registered on your Apple Developer team. Revoking invalidates the certificate on Apple's portal.</key>
+	<string>在你的 Apple 開發者團隊中註冊的憑證。撤銷後，該憑證會在 Apple 開發者網站上失效。</string>
+	<key>Change App Icon</key>
+	<string>更換 App 圖示</string>
+	<key>Change Certificate</key>
+	<string>更改憑證</string>
+	<key>Change Icon</key>
+	<string>換圖像</string>
+	<key>Changes saved</key>
+	<string>已儲存變更</string>
+	<key>Changing Anisette config will invalidate your current provisioned Anisette data and you will be signed out.
+
+This action will require a restart, do you want to proceed?</key>
+	<string>更改 Anisette 設定會使你目前已佈建的 Anisette 資料失效，並將你登出。\n\n此動作需要重新啟動，確定要繼續嗎？</string>
+	<key>Changing the EMProxy setting requires restarting SideStore. If canceled, changes will not be saved.</key>
+	<string>更改 EMProxy 設定需要重新啟動 SideStore。若取消，變更將不會儲存。</string>
+	<key>Changing the Minimuxer backend requires restarting SideStore. If canceled, changes will not be saved.</key>
+	<string>更改 minimuxer 後端需要重新啟動 SideStore。若取消，變更將不會儲存。</string>
+	<key>Check Version Info (/ver/)</key>
+	<string>檢查版本資訊（/ver/）</string>
+	<key>Checking Connection…</key>
+	<string>正在檢查連線…</string>
+	<key>Checksum (SHA-256) Check</key>
+	<string>SHA-256校驗</string>
+	<key>Choose App Extensions</key>
+	<string>選擇App Extension</string>
+	<key>Choose App ID</key>
+	<string>選擇 App ID</string>
+	<key>Choose Different Number</key>
+	<string>選擇其他號碼</string>
+	<key>Choose from registered team App IDs or specify a custom App ID / identifier.</key>
+	<string>從團隊已註冊的 App ID 中選擇，或指定自訂 App ID / 識別碼。</string>
+	<key>Classic games in your pocket</key>
+	<string>口袋裡的經典遊戲</string>
+	<key>Clean Staged App</key>
+	<string>清除暫存App</string>
+	<key>Clear</key>
+	<string>清除</string>
+	<key>Clear All</key>
+	<string>全部清除</string>
+	<key>Clear App Cache</key>
+	<string>清除App快取</string>
+	<key>Clear Cache</key>
+	<string>清快取</string>
+	<key>Clear Data Cache…</key>
+	<string>清除資料快取…</string>
+	<key>Clear Error Log</key>
+	<string>清除錯誤</string>
+	<key>Clear Imported File?</key>
+	<string>要清除已匯入的檔案嗎？</string>
+	<key>Clear Key</key>
+	<string>清除金鑰</string>
+	<key>Clear Keychain Items</key>
+	<string>清除鑰匙圈項目</string>
+	<key>Clear Private Key</key>
+	<string>清除私密金鑰</string>
+	<key>Clear Refresh Attempts</key>
+	<string>清除重整嘗試紀錄</string>
+	<key>Clear local Anisette provisioning data from Keychain</key>
+	<string>從鑰匙圈清除本機 Anisette 佈建資料</string>
+	<key>Clear pKey</key>
+	<string>清除 pKey</string>
+	<key>Cleared adi.pb!</key>
+	<string>已清adi.pb!</string>
+	<key>Client Config</key>
+	<string>用戶端設定</string>
+	<key>Client ID</key>
+	<string>用戶ID</string>
+	<key>Close</key>
+	<string>關閉</string>
+	<key>Code Signature Seal</key>
+	<string>程式碼簽章封印</string>
+	<key>CodeResources XML</key>
+	<string>CodeResources</string>
+	<key>Companion Link (Apple Watch)</key>
+	<string>Apple Watch連結</string>
+	<key>Configured Target</key>
+	<string>已設定的目標</string>
+	<key>Configures the local UDP loopback host and port bound by EMProxy.</key>
+	<string>設定 EMProxy 綁定的本機 UDP 回送主機與連接埠。</string>
+	<key>Connect to Target Device</key>
+	<string>連線到目標裝置</string>
+	<key>Connect to Wi-Fi and VPN</key>
+	<string>連上 Wi-Fi 與 VPN</string>
+	<key>Connecting to device...</key>
+	<string>正在連線裝置...</string>
+	<key>Connection</key>
+	<string>連線</string>
+	<key>Connection Config</key>
+	<string>連線設定</string>
+	<key>Connection Configuration</key>
+	<string>連線設定</string>
+	<key>Connection Details</key>
+	<string>連線詳細資訊</string>
+	<key>Connection Mode</key>
+	<string>連線模式</string>
+	<key>Connection Status</key>
+	<string>連線狀態</string>
+	<key>Connection error code: %@</key>
+	<string>連線錯誤碼:%@</string>
+	<key>Console Log</key>
+	<string>主控台記錄</string>
+	<key>Constrained Application Protocol (CoAP)</key>
+	<string>受限應用協定(CoAP)</string>
+	<key>Continue Without Revoking</key>
+	<string>繼續且不撤銷</string>
+	<key>Control if SideStore automatically rotates/retries servers upon failure.</key>
+	<string>控制 SideStore 在失敗時是否自動輪替／重試伺服器。</string>
+	<key>Copied Visible Logs to Clipboard</key>
+	<string>已將可見的記錄拷貝到剪貼簿</string>
+	<key>Copied to Clipboard</key>
+	<string>已拷貝到剪貼簿</string>
+	<key>Copies of signed app bundles exported to your Documents folder. These can be shared or retrieved via the Files app.</key>
+	<string>匯出到「文件」資料夾的已簽署 App 套件副本。可透過「檔案」App 分享或取用。</string>
+	<key>Copy</key>
+	<string>拷貝</string>
+	<key>Copy Address</key>
+	<string>拷貝位址</string>
+	<key>Copy Details as JSON</key>
+	<string>以 JSON 拷貝詳細資訊</string>
+	<key>Copy Error Code</key>
+	<string>拷貝錯誤碼</string>
+	<key>Copy Error Message</key>
+	<string>拷貝錯誤訊息</string>
+	<key>Copy Host:Port Endpoint</key>
+	<string>拷貝 Host:Port 端點</string>
+	<key>Copy Identifier</key>
+	<string>拷貝識別碼</string>
+	<key>Copy Interface</key>
+	<string>拷貝介面</string>
+	<key>Copy Key</key>
+	<string>拷貝金鑰</string>
+	<key>Copy Response</key>
+	<string>拷貝回應</string>
+	<key>Copy S/N</key>
+	<string>拷貝序號</string>
+	<key>Copy SSH Command</key>
+	<string>拷貝 SSH 指令</string>
+	<key>Copy UDID</key>
+	<string>拷貝 UDID</string>
+	<key>Copy Value</key>
+	<string>拷貝數值</string>
+	<key>Copy as New Name</key>
+	<string>拷貝為新名稱</string>
+	<key>Copy pKey (.pem)</key>
+	<string>拷貝 pKey（.pem）</string>
+	<key>Copy pubK (.pem)</key>
+	<string>拷貝 pubK（.pem）</string>
+	<key>Core Requirements</key>
+	<string>核心需求</string>
+	<key>CoreDevice Remote Service Discovery (RSD)</key>
+	<string>CoreDevice遠端服務探索(RSD)</string>
+	<key>Correct &amp; Proceed</key>
+	<string>修正並繼續</string>
+	<key>Could Not Reach Servers</key>
+	<string>無法連線伺服器</string>
+	<key>Could not back up “%@”.</key>
+	<string>無法備份「%@」。</string>
+	<key>Could not connect to SideStore.</key>
+	<string>無法連線到SideStore。</string>
+	<key>Could not find device</key>
+	<string>找不到裝置</string>
+	<key>Could not find profile</key>
+	<string>找不到描述檔</string>
+	<key>Could not load image</key>
+	<string>無法載入影像</string>
+	<key>Could not refresh %@ sources.</key>
+	<string>無法重整%@個來源。</string>
+	<key>Could not refresh store.</key>
+	<string>無法重整商店。</string>
+	<key>Could not restore “%@”.</key>
+	<string>無法回復「%@」。</string>
+	<key>Create</key>
+	<string>建立</string>
+	<key>Create App Group</key>
+	<string>建立 App 群組</string>
+	<key>Create Backup</key>
+	<string>建立備份</string>
+	<key>Create Certificate</key>
+	<string>建立憑證</string>
+	<key>Create IPA</key>
+	<string>建立IPA</string>
+	<key>Created (Unknown Date)</key>
+	<string>建立日期(未知)</string>
+	<key>Created By</key>
+	<string>建立者</string>
+	<key>Created By: </key>
+	<string>建立者： </string>
+	<key>Created Date</key>
+	<string>建立日期</string>
+	<key>Creation Date</key>
+	<string>建立日期</string>
+	<key>Cryptographic Keys</key>
+	<string>加密金鑰</string>
+	<key>Current App</key>
+	<string>目前App</string>
+	<key>Current App &amp; Active Global</key>
+	<string>目前App與全域啟用</string>
+	<key>Custom URL Schemes</key>
+	<string>自訂 URL Scheme</string>
+	<key>Custom third-party certificate (different team)</key>
+	<string>自訂第三方憑證（不同團隊）</string>
+	<key>Customization</key>
+	<string>自訂</string>
+	<key>Customize App Extensions</key>
+	<string>自訂App延伸功能</string>
+	<key>Cyberpunk Gold</key>
+	<string>賽博金</string>
+	<key>DATABASE OPTIONS</key>
+	<string>資料庫選項</string>
+	<key>DAYS</key>
+	<string>天</string>
+	<key>DEVELOPER SERVICES</key>
+	<string>開發者服務</string>
+	<key>DEVICE &amp; IDENTITY</key>
+	<string>裝置與身分</string>
+	<key>DEVICE (TCP) PROBE TIMEOUT</key>
+	<string>裝置（TCP）探測逾時</string>
+	<key>DISCOVERED NEARBY</key>
+	<string>在附近探索到</string>
+	<key>DNS-SD Records</key>
+	<string>DNS-SD 紀錄</string>
+	<key>DYNAMIC CRYPTOGRAPHIC TOKENS</key>
+	<string>動態加密權杖</string>
+	<key>Data Protection</key>
+	<string>資料保護</string>
+	<key>Date Modified</key>
+	<string>修改日期</string>
+	<key>Date is in invalid format.</key>
+	<string>日期格式無效。</string>
+	<key>Deactivate</key>
+	<string>停用</string>
+	<key>Deactivate %@ Failed</key>
+	<string>停用%@失敗</string>
+	<key>Deactivate App</key>
+	<string>停用App</string>
+	<key>Deactivate Certificate</key>
+	<string>停用憑證</string>
+	<key>Deactivate Locally</key>
+	<string>在本機停用</string>
+	<key>Debug Description</key>
+	<string>偵錯描述</string>
+	<key>Decrypt</key>
+	<string>解密</string>
+	<key>Decrypt Backup</key>
+	<string>解密備份</string>
+	<key>Default Configuration</key>
+	<string>預設設定</string>
+	<key>Delete</key>
+	<string>刪除</string>
+	<key>Delete &amp; Exit</key>
+	<string>刪除並結束</string>
+	<key>Delete All</key>
+	<string>全部刪除</string>
+	<key>Delete All Profiles on Portal</key>
+	<string>刪除開發者網站上的所有描述檔</string>
+	<key>Delete App</key>
+	<string>刪除App</string>
+	<key>Delete App Group?</key>
+	<string>要刪除 App 群組嗎？</string>
+	<key>Delete App ID?</key>
+	<string>刪除App ID?</string>
+	<key>Delete Backup</key>
+	<string>刪除備份</string>
+	<key>Delete Backup for “%@”?</key>
+	<string>刪除「%@」的備份?</string>
+	<key>Delete Cache</key>
+	<string>刪除快取</string>
+	<key>Delete Cached App?</key>
+	<string>要刪除快取的 App 嗎？</string>
+	<key>Delete Certificate</key>
+	<string>刪除憑證</string>
+	<key>Delete Database</key>
+	<string>刪除資料庫</string>
+	<key>Delete Device</key>
+	<string>刪除裝置</string>
+	<key>Delete Device?</key>
+	<string>要刪除裝置嗎？</string>
+	<key>Delete Profile from Portal</key>
+	<string>從開發者網站刪除描述檔</string>
+	<key>Delete Provisioning Profile?</key>
+	<string>要刪除佈建描述檔嗎？</string>
+	<key>Delete and Reset</key>
+	<string>刪除並重置</string>
+	<key>Delete “%@”?</key>
+	<string>刪除「%@」?</string>
+	<key>Deleting profiles on the developer portal allows Apple to issue fresh profiles with updated certificates and unflagged UUIDs.</key>
+	<string>刪除開發者網站上的描述檔後，Apple 便可重新核發包含已更新憑證與未被標記 UUID 的描述檔。</string>
+	<key>Deleting the database will remove all app entries and sources from SideStore.</key>
+	<string>刪除資料庫會移除 SideStore 中的所有 App 項目與來源。</string>
+	<key>Description</key>
+	<string>描述</string>
+	<key>Deselect All</key>
+	<string>取消全選</string>
+	<key>Developer</key>
+	<string>開發者</string>
+	<key>Developer Account</key>
+	<string>開發者帳號</string>
+	<key>Developer Certificate</key>
+	<string>開發者憑證</string>
+	<key>Developer Disk Image (DDI)</key>
+	<string>開發者磁碟映像(DDI)</string>
+	<key>Developer Options</key>
+	<string>開發者選項</string>
+	<key>Developer Portal</key>
+	<string>開發者網站</string>
+	<key>Developer Portal Error</key>
+	<string>開發者網站錯誤</string>
+	<key>Developer Portal Info</key>
+	<string>開發者網站資訊</string>
+	<key>Developer Portal Services</key>
+	<string>開發者網站服務</string>
+	<key>Developers</key>
+	<string>開發者</string>
+	<key>Device Connected</key>
+	<string>裝置已連線</string>
+	<key>Device Details</key>
+	<string>裝置詳細資訊</string>
+	<key>Device ID</key>
+	<string>裝置ID</string>
+	<key>Device IDs</key>
+	<string>裝置 ID</string>
+	<key>Device IP</key>
+	<string>裝置IP</string>
+	<key>Device Identifier</key>
+	<string>裝置識別碼</string>
+	<key>Device Identifier (UDID)</key>
+	<string>裝置識別碼（UDID）</string>
+	<key>Device Info</key>
+	<string>裝置資訊</string>
+	<key>Device Information</key>
+	<string>裝置資訊</string>
+	<key>Device Name</key>
+	<string>裝置名稱</string>
+	<key>Device Reachability (Ping)</key>
+	<string>裝置連線測試(Ping)</string>
+	<key>Device Type</key>
+	<string>裝置類型</string>
+	<key>Device UDID</key>
+	<string>裝置 UDID</string>
+	<key>Devices</key>
+	<string>裝置</string>
+	<key>Devices registered on your developer team can run development-signed apps. Tap any device to edit its name, disable, or delete it.</key>
+	<string>在你的開發者團隊中註冊的裝置可執行以開發憑證簽署的 App。點一下任一裝置即可編輯名稱、停用或刪除。</string>
+	<key>Diagnostics &amp; Tools</key>
+	<string>診斷與工具</string>
+	<key>Digital Audio Access Protocol (iTunes)</key>
+	<string>數位音訊存取協定(iTunes)</string>
+	<key>Digital Photo Access Protocol (iPhoto)</key>
+	<string>數位照片存取協定(iPhoto)</string>
+	<key>Disable</key>
+	<string>停用</string>
+	<key>Disable All Verifications</key>
+	<string>停用所有驗證</string>
+	<key>Disable App Limit</key>
+	<string>解除 App 數量限制</string>
+	<key>Disable Device</key>
+	<string>停用裝置</string>
+	<key>Disable Device?</key>
+	<string>要停用裝置嗎？</string>
+	<key>Disable Idle Timeout</key>
+	<string>停用自動鎖定</string>
+	<key>Disable URL Response Caching</key>
+	<string>停用URL回應快取</string>
+	<key>Disabled</key>
+	<string>已停用</string>
+	<key>Discovering Bonjour…</key>
+	<string>正在探索Bonjour…</string>
+	<key>Discovery</key>
+	<string>探索</string>
+	<key>Display Mode</key>
+	<string>顯示模式</string>
+	<key>Do you want to clear all keychain items related to this SideStore instance?</key>
+	<string>要清除與此 SideStore 實例相關的所有鑰匙圈項目嗎？</string>
+	<key>Done</key>
+	<string>完成</string>
+	<key>Done Selecting</key>
+	<string>完成選取</string>
+	<key>Download %@</key>
+	<string>下載%@</string>
+	<key>Download %@ %@</key>
+	<string>下載%@ %@</string>
+	<key>Download App</key>
+	<string>下載App</string>
+	<key>Download Apps</key>
+	<string>下載 App</string>
+	<key>Download Profile (.mobileprovision)</key>
+	<string>下載描述檔（.mobileprovision）</string>
+	<key>Download Provisioning Profile</key>
+	<string>下載佈建描述檔</string>
+	<key>Downloading %@…</key>
+	<string>正在下載%@…</string>
+	<key>Drag to reorder server priority. Swipe left on a server to hide or unhide it.</key>
+	<string>拖移以調整伺服器優先順序。在伺服器上向左滑動即可隱藏或取消隱藏。</string>
+	<key>ECDSA with SHA-256</key>
+	<string>ECDSA SHA-256</string>
+	<key>EMPROXY &amp; WIREGUARD</key>
+	<string>EMProxy 與 WireGuard</string>
+	<key>EMProxy (WireGuard) Server</key>
+	<string>EMProxy伺服器</string>
+	<key>ENVIRONMENT &amp; LOCALIZATION</key>
+	<string>環境與語言</string>
+	<key>Edit</key>
+	<string>編輯</string>
+	<key>Edit Device</key>
+	<string>編輯裝置</string>
+	<key>Edit Identifier Configuration</key>
+	<string>編輯識別碼設定</string>
+	<key>Edit Name</key>
+	<string>編輯名稱</string>
+	<key>Electric Pink</key>
+	<string>電光粉</string>
+	<key>Email</key>
+	<string>電子郵件</string>
+	<key>Embedded Entitlements</key>
+	<string>內嵌的權限（Entitlements）</string>
+	<key>Emerald Mint</key>
+	<string>翡翠薄荷</string>
+	<key>Empty Directory</key>
+	<string>空的目錄</string>
+	<key>Empty directory</key>
+	<string>空的目錄</string>
+	<key>Enable</key>
+	<string>啟用</string>
+	<key>Enable Auto Rotation</key>
+	<string>啟用自動輪替</string>
+	<key>Enable Beta Updates</key>
+	<string>啟用 Beta 更新</string>
+	<key>Enable JIT</key>
+	<string>啟用JIT</string>
+	<key>Enable JIT for %@ Failed</key>
+	<string>啟用%@的JIT失敗</string>
+	<key>Enable LocalDevVPN and use Sidestore on the go.</key>
+	<string>開啟 LocalDevVPN，隨時隨地使用 SideStore。</string>
+	<key>Enable SideJITServer</key>
+	<string>啟用 SideJITServer</string>
+	<key>Enabled JIT for</key>
+	<string>已啟用JIT:</string>
+	<key>Encoding Failed</key>
+	<string>編碼失敗</string>
+	<key>Encrypted (DRM)</key>
+	<string>已加密(DRM)</string>
+	<key>Encryption payload failed.</key>
+	<string>加密資料失敗。</string>
+	<key>Ensure **Local Network Access** is provided otherwise this function may not work as intended since it is based on L N A...</key>
+	<string>請確認已提供**區域網路存取**權限，否則此功能可能無法正常運作，因為它仰賴區域網路存取...</string>
+	<key>Ensure both devices are on the same Wi-Fi network.</key>
+	<string>請確認兩台裝置連接到同一個 Wi-Fi 網路。</string>
+	<key>Enter Pairing PIN</key>
+	<string>輸入配對 PIN</string>
+	<key>Enter a new name for this item:</key>
+	<string>輸入此項目的新名稱：</string>
+	<key>Enter a new name:</key>
+	<string>輸入新名稱:</string>
+	<key>Enter the 6-digit code displayed on your Apple TV / device screen.</key>
+	<string>輸入 Apple TV／裝置螢幕上顯示的 6 位數代碼。</string>
+	<key>Enter the password used to encrypt this backup file.</key>
+	<string>輸入用來加密此備份檔案的密碼。</string>
+	<key>Entitlements</key>
+	<string>權限（Entitlements）</string>
+	<key>Entry Point</key>
+	<string>進入點</string>
+	<key>Error</key>
+	<string>錯誤</string>
+	<key>Error Description</key>
+	<string>錯誤描述</string>
+	<key>Error Details</key>
+	<string>錯誤詳細</string>
+	<key>Error Log</key>
+	<string>錯誤記錄</string>
+	<key>Error code: %@</key>
+	<string>錯誤碼:%@</string>
+	<key>Error loading image</key>
+	<string>載入影像錯誤</string>
+	<key>Error: Backup directory URL not found.</key>
+	<string>錯誤：找不到備份目錄URL。</string>
+	<key>Errors copying items:
+</key>
+	<string>拷貝項目錯誤:
+</string>
+	<key>Errors deleting items:
+</key>
+	<string>刪除項目錯誤:
+</string>
+	<key>Errors renaming items:
+</key>
+	<string>重新命名錯誤:
+</string>
+	<key>Executable</key>
+	<string>執行檔</string>
+	<key>Experimental Features</key>
+	<string>實驗性功能</string>
+	<key>Expiration Date</key>
+	<string>到期日</string>
+	<key>Expired</key>
+	<string>已過期</string>
+	<key>Expires (Unknown Date)</key>
+	<string>到期日(未知)</string>
+	<key>Expires in</key>
+	<string>剩餘</string>
+	<key>Expires in
+</key>
+	<string>到期時間\n</string>
+	<key>Expiry Date</key>
+	<string>到期日</string>
+	<key>Export</key>
+	<string>匯出</string>
+	<key>Export (.der)</key>
+	<string>匯出（.der）</string>
+	<key>Export (.pem)</key>
+	<string>匯出（.pem）</string>
+	<key>Export Account</key>
+	<string>匯出帳號</string>
+	<key>Export Account JSON</key>
+	<string>匯出帳號 JSON</string>
+	<key>Export Backup</key>
+	<string>匯出備份</string>
+	<key>Export Certificate</key>
+	<string>匯出憑證</string>
+	<key>Export Certificate Password</key>
+	<string>匯出憑證密碼</string>
+	<key>Export Config JSON</key>
+	<string>匯出設定 JSON</string>
+	<key>Export Current</key>
+	<string>匯出目前版本</string>
+	<key>Export Database</key>
+	<string>匯出資料庫</string>
+	<key>Export Error</key>
+	<string>匯出錯誤</string>
+	<key>Export Failed</key>
+	<string>匯出失敗</string>
+	<key>Export File</key>
+	<string>匯出檔</string>
+	<key>Export Full (.p12)</key>
+	<string>匯出完整（.p12）</string>
+	<key>Export Log</key>
+	<string>匯出Log</string>
+	<key>Export Original</key>
+	<string>匯出原始版本</string>
+	<key>Export Private Key</key>
+	<string>匯出私鑰</string>
+	<key>Export Public (.der)</key>
+	<string>匯出公開金鑰（.der）</string>
+	<key>Export Public (.pem)</key>
+	<string>匯出公開金鑰（.pem）</string>
+	<key>Export Public Key</key>
+	<string>匯出公鑰</string>
+	<key>Export Resigned IPA</key>
+	<string>匯出重簽IPA</string>
+	<key>Export Resigned IPAs</key>
+	<string>匯出重簽IPA</string>
+	<key>Export Sources</key>
+	<string>匯出來源</string>
+	<key>Export WireGuard Config</key>
+	<string>匯出 WireGuard 設定</string>
+	<key>Export/Share</key>
+	<string>匯出／分享</string>
+	<key>Exported Resigned Apps</key>
+	<string>已匯出的重新簽署 App</string>
+	<key>Exports SideStore.conf to import into WireGuard VPN app</key>
+	<string>匯出 SideStore.conf 以匯入 WireGuard VPN App</string>
+	<key>Extended Virtual Addressing</key>
+	<string>延伸虛擬定址</string>
+	<key>Extension Metadata</key>
+	<string>延伸功能中繼資料</string>
+	<key>Extraction Failed</key>
+	<string>解壓縮失敗</string>
+	<key>FEATURE FLAGS</key>
+	<string>功能旗標</string>
+	<key>FREE</key>
+	<string>免費</string>
+	<key>Failed to Activate %@</key>
+	<string>啟用%@失敗</string>
+	<key>Failed to Backup %@</key>
+	<string>備份%@失敗</string>
+	<key>Failed to Clear Error Log</key>
+	<string>清除錯誤記錄失敗</string>
+	<key>Failed to Deactivate %@</key>
+	<string>停用%@失敗</string>
+	<key>Failed to Enable JIT for %@</key>
+	<string>啟用%@的JIT失敗</string>
+	<key>Failed to Install %@</key>
+	<string>安裝%@失敗</string>
+	<key>Failed to Refresh %@</key>
+	<string>重整%@失敗</string>
+	<key>Failed to Refresh Apps</key>
+	<string>App重整失敗</string>
+	<key>Failed to Remove %@</key>
+	<string>移除%@失敗</string>
+	<key>Failed to Resign %@</key>
+	<string>重簽%@失敗</string>
+	<key>Failed to Resign SideStore</key>
+	<string>重簽SideStore失敗</string>
+	<key>Failed to Restore %@ Backup</key>
+	<string>回復%@備份失敗</string>
+	<key>Failed to Rotate Log</key>
+	<string>輪替記錄失敗</string>
+	<key>Failed to Sign In</key>
+	<string>登入失敗</string>
+	<key>Failed to Update %@</key>
+	<string>更新%@失敗</string>
+	<key>Failed to copy serial number</key>
+	<string>拷貝序號失敗</string>
+	<key>Failed to encode pairingFile!</key>
+	<string>編碼配對檔失敗!</string>
+	<key>Failed to find Pairing File!</key>
+	<string>找不到配對檔!</string>
+	<key>Failed to generate random salt.</key>
+	<string>產生隨機鹽值失敗。</string>
+	<key>Failed to load image data</key>
+	<string>載入影像資料失敗</string>
+	<key>Failed to read private key: </key>
+	<string>讀取私密金鑰失敗:</string>
+	<key>Failed to refresh %@ Sources</key>
+	<string>重整%@個來源失敗</string>
+	<key>Failed to refresh %@ apps.</key>
+	<string>重整%@個App失敗。</string>
+	<key>Failed to refresh 1 app.</key>
+	<string>重整1個App失敗。</string>
+	<key>Failed to refresh Source '%@'</key>
+	<string>重整來源「%@」失敗</string>
+	<key>Failed to refresh Store</key>
+	<string>重整商店失敗</string>
+	<key>Failed to resize icon image</key>
+	<string>調整圖像大小失敗</string>
+	<key>Failed to revoke certificate.</key>
+	<string>撤銷憑證失敗。</string>
+	<key>Failed to start EMProxy!</key>
+	<string>啟動EMProxy失敗!</string>
+	<key>Failed to stop EMProxy!</key>
+	<string>停止EMProxy失敗!</string>
+	<key>Failure Reason</key>
+	<string>失敗原因</string>
+	<key>Featured Apps</key>
+	<string>精選App</string>
+	<key>Fetch</key>
+	<string>取得</string>
+	<key>Fetch App IDs</key>
+	<string>取得App ID</string>
+	<key>Fetch Current Device UDID</key>
+	<string>取得目前裝置 UDID</string>
+	<key>Fetch Failed</key>
+	<string>取得失敗</string>
+	<key>Fetch Provisioning Profiles</key>
+	<string>取得佈建描述檔</string>
+	<key>Fetch Source</key>
+	<string>取得來源</string>
+	<key>Fetch from server first.</key>
+	<string>請先從伺服器取得</string>
+	<key>Fetched server config!</key>
+	<string>已取得設定!</string>
+	<key>Fetching Anisette Servers...</key>
+	<string>正在取得 Anisette 伺服器⋯</string>
+	<key>Fetching certificates...</key>
+	<string>正在取得憑證⋯</string>
+	<key>File Already Exists</key>
+	<string>檔案已存在</string>
+	<key>File Password</key>
+	<string>檔案密碼</string>
+	<key>File Selection Failed</key>
+	<string>檔案選取失敗</string>
+	<key>File Transfer Protocol</key>
+	<string>檔案傳輸協定</string>
+	<key>File password cannot be empty.</key>
+	<string>檔案密碼不可空白。</string>
+	<key>Files in Database Dir:</key>
+	<string>DB目錄檔案：</string>
+	<key>Fill Current Device Name</key>
+	<string>填入目前裝置名稱</string>
+	<key>Filter &amp; Sort</key>
+	<string>篩選與排序</string>
+	<key>Finish Refresh</key>
+	<string>完成重整</string>
+	<key>First Letter</key>
+	<string>首字母</string>
+	<key>Folders First</key>
+	<string>資料夾優先</string>
+	<key>Follow SideStore for updates</key>
+	<string>追蹤 SideStore 取得最新消息</string>
+	<key>Follow us on Instagram!</key>
+	<string>在 Instagram 追蹤我們！</string>
+	<key>Follow us on Twitter!</key>
+	<string>在 Twitter 追蹤我們！</string>
+	<key>Format Version</key>
+	<string>格式版本</string>
+	<key>Free Developer Account</key>
+	<string>免費開發者帳號</string>
+	<key>Free Developer Profile</key>
+	<string>免費開發設定檔</string>
+	<key>Full Spectrum Color Wheel</key>
+	<string>全色域色輪</string>
+	<key>GENERAL</key>
+	<string>一般</string>
+	<key>GRANDSLAM AUTH (GSA)</key>
+	<string>GrandSlam驗證</string>
+	<key>General Info</key>
+	<string>一般資訊</string>
+	<key>General Metadata</key>
+	<string>一般中繼資料</string>
+	<key>Generate</key>
+	<string>產生</string>
+	<key>Google Cast (Chromecast)</key>
+	<string>Google Cast</string>
+	<key>Got it</key>
+	<string>知道了</string>
+	<key>Group By</key>
+	<string>分組依據</string>
+	<key>Group Certificates</key>
+	<string>分組憑證</string>
+	<key>Group Identifier</key>
+	<string>群組識別碼</string>
+	<key>Group identifier must start with 'group.' prefix (e.g. group.com.example.shared).</key>
+	<string>群組識別碼必須以「group.」前綴開頭（例如 group.com.example.shared）。</string>
+	<key>Group: None</key>
+	<string>群組:無</string>
+	<key>HEX Code</key>
+	<string>色碼</string>
+	<key>HSL Format</key>
+	<string>HSL格式</string>
+	<key>Has Private Key</key>
+	<string>有私密金鑰</string>
+	<key>Header Version</key>
+	<string>標頭版本</string>
+	<key>Header: Version</key>
+	<string>標頭:版本</string>
+	<key>Health Check</key>
+	<string>健康檢查</string>
+	<key>Hex code is invalid.</key>
+	<string>色碼無效。</string>
+	<key>Hidden</key>
+	<string>已隱藏</string>
+	<key>Hide Details</key>
+	<string>隱藏詳細</string>
+	<key>Hide Hidden</key>
+	<string>不顯示</string>
+	<key>Home Assistant Smart Home</key>
+	<string>Home Assistant</string>
+	<key>HomeKit Accessory</key>
+	<string>HomeKit配件</string>
+	<key>HomeKit Accessory Protocol</key>
+	<string>HomeKit配件協定</string>
+	<key>How it works</key>
+	<string>運作方式</string>
+	<key>ID: </key>
+	<string>ID： </string>
+	<key>IPA File</key>
+	<string>IPA檔</string>
+	<key>IPv4 &amp; IPv6</key>
+	<string>IPv4與IPv6</string>
+	<key>IPv4 Address</key>
+	<string>IPv4位址</string>
+	<key>IPv4 First</key>
+	<string>IPv4 優先</string>
+	<key>IPv4 Loopback</key>
+	<string>IPv4迴路</string>
+	<key>IPv4:</key>
+	<string>IPv4：</string>
+	<key>IPv6 Address</key>
+	<string>IPv6位址</string>
+	<key>IPv6 Address (Link-Local)</key>
+	<string>IPv6(本地鏈路)</string>
+	<key>IPv6 Address (Unique-Local)</key>
+	<string>IPv6(唯一本地)</string>
+	<key>IPv6 First</key>
+	<string>IPv6 優先</string>
+	<key>IPv6 Loopback</key>
+	<string>IPv6迴路</string>
+	<key>IPv6:</key>
+	<string>IPv6：</string>
+	<key>Identifier</key>
+	<string>識別碼</string>
+	<key>Iface:</key>
+	<string>介面：</string>
+	<key>Import</key>
+	<string>匯入</string>
+	<key>Import Account</key>
+	<string>匯入帳號</string>
+	<key>Import Account JSON</key>
+	<string>匯入帳號 JSON</string>
+	<key>Import Backup</key>
+	<string>匯入備份</string>
+	<key>Import Certificate Password</key>
+	<string>匯入憑證密碼</string>
+	<key>Import Certificates</key>
+	<string>匯入憑證</string>
+	<key>Import Config JSON</key>
+	<string>匯入設定 JSON</string>
+	<key>Import Error</key>
+	<string>匯入錯誤</string>
+	<key>Import Failed</key>
+	<string>匯入失敗</string>
+	<key>Import Failures</key>
+	<string>匯入失敗項目</string>
+	<key>Import File</key>
+	<string>匯入檔</string>
+	<key>Import Log File</key>
+	<string>匯入記錄檔</string>
+	<key>Import Log...</key>
+	<string>匯入記錄⋯</string>
+	<key>Import Server Catalog?</key>
+	<string>要匯入伺服器目錄嗎？</string>
+	<key>Import Sources</key>
+	<string>匯入來源</string>
+	<key>Import Summary</key>
+	<string>匯入摘要</string>
+	<key>Import from File</key>
+	<string>從檔案匯入</string>
+	<key>Imported File</key>
+	<string>已匯入檔</string>
+	<key>Imported successfully</key>
+	<string>已成功匯入</string>
+	<key>In-App Purchase</key>
+	<string>App內購買</string>
+	<key>Include Account Password</key>
+	<string>包含帳號密碼</string>
+	<key>Incorrect password for </key>
+	<string>密碼錯誤:</string>
+	<key>Increased Debugging Memory Limit</key>
+	<string>提高偵錯記憶體上限</string>
+	<key>Increased Memory Limit</key>
+	<string>提高記憶體上限</string>
+	<key>Index path out of range.</key>
+	<string>索引超出範圍。</string>
+	<key>Install</key>
+	<string>安裝</string>
+	<key>Install %@</key>
+	<string>安裝%@</string>
+	<key>Install %@ Failed</key>
+	<string>安裝%@失敗</string>
+	<key>Install App</key>
+	<string>安裝App</string>
+	<key>Install IPA</key>
+	<string>安裝IPA</string>
+	<key>Installed</key>
+	<string>已安裝</string>
+	<key>Installed App</key>
+	<string>已安裝App</string>
+	<key>Installed Apps</key>
+	<string>已安裝App</string>
+	<key>Installed Date</key>
+	<string>安裝日期</string>
+	<key>Inter-App Audio</key>
+	<string>App間音訊</string>
+	<key>Interactive</key>
+	<string>互動式</string>
+	<key>Intermediate CA</key>
+	<string>中繼CA</string>
+	<key>Internal App Cache</key>
+	<string>內部 App 快取</string>
+	<key>Internet Printing Protocol</key>
+	<string>網際網路列印協定</string>
+	<key>Invalid Configuration</key>
+	<string>無效的設定</string>
+	<key>Invalid JSON Structure</key>
+	<string>JSON結構無效</string>
+	<key>Invalid JSON format.</key>
+	<string>JSON格式無效。</string>
+	<key>Invalid Mach-O Binary</key>
+	<string>無效的 Mach-O 二進位檔</string>
+	<key>Invalid OCSP response DER</key>
+	<string>OCSP回應DER無效</string>
+	<key>Invalid OCSP responseStatus tag</key>
+	<string>OCSP回應狀態無效</string>
+	<key>Invalid Pairing File</key>
+	<string>無效配對檔案</string>
+	<key>Invalid Provisioning Profile</key>
+	<string>無效的佈建描述檔</string>
+	<key>Invalid URL</key>
+	<string>URL無效</string>
+	<key>Invalid icon image data</key>
+	<string>圖像資料無效</string>
+	<key>Invalid password.</key>
+	<string>密碼無效。</string>
+	<key>Invalid response data</key>
+	<string>回應資料無效</string>
+	<key>JIT Requirements</key>
+	<string>JIT 需求</string>
+	<key>JIT Successfully Enabled</key>
+	<string>JIT已成功啟用</string>
+	<key>JitStreamer Service</key>
+	<string>JitStreamer服務</string>
+	<key>Keep Anisette data</key>
+	<string>保留Anisette</string>
+	<key>Keep Anisette headers</key>
+	<string>保留Anisette標頭</string>
+	<key>Keep Local Certificate</key>
+	<string>保留本機憑證</string>
+	<key>Keep Original</key>
+	<string>保留原始</string>
+	<key>Keep SideSign headers</key>
+	<string>保留SideSign標頭</string>
+	<key>Keep header customizations</key>
+	<string>保留自訂標頭</string>
+	<key>Keep signing certificate</key>
+	<string>保留簽署憑證</string>
+	<key>Key Added</key>
+	<string>已新增金鑰</string>
+	<key>Keychain authentication failed.</key>
+	<string>鑰匙圈驗證失敗。</string>
+	<key>Keychain item already exists.</key>
+	<string>鑰匙圈項目已存在。</string>
+	<key>Keychain item not found.</key>
+	<string>找不到鑰匙圈項目</string>
+	<key>Keychain security error.</key>
+	<string>鑰匙圈安全錯誤。</string>
+	<key>Keys: </key>
+	<string>金鑰： </string>
+	<key>LIVE INTERFACE PREVIEW</key>
+	<string>即時介面預覽</string>
+	<key>LOCAL NETWORK INTERFACES</key>
+	<string>本機網路介面</string>
+	<key>LOGGING &amp; DIAGNOSTICS</key>
+	<string>記錄與診斷</string>
+	<key>Last Updated</key>
+	<string>上次更新</string>
+	<key>Last Updated: %@</key>
+	<string>更新:%@</string>
+	<key>Latest Server Response</key>
+	<string>最新伺服器回應</string>
+	<key>Launch SideStore</key>
+	<string>啟動 SideStore</string>
+	<key>Launch app to update widget</key>
+	<string>開啟 App 以更新小工具</string>
+	<key>Leave SideStore running in the background on your idevice.</key>
+	<string>讓 SideStore 在裝置背景持續執行。</string>
+	<key>Leave empty to automatically discover SideJITServer on your local network via Bonjour.</key>
+	<string>留空即可透過 Bonjour 在區域網路中自動探索 SideJITServer。</string>
+	<key>Licenses</key>
+	<string>授權條款</string>
+	<key>Loaded (Connection down)</key>
+	<string>已載入(連線中斷)</string>
+	<key>Loading</key>
+	<string>讀取</string>
+	<key>Loading Cache...</key>
+	<string>讀取快取...</string>
+	<key>Loading apps…</key>
+	<string>正在載入…</string>
+	<key>Loading directory contents...</key>
+	<string>正在載入目錄內容⋯</string>
+	<key>Local User ID</key>
+	<string>本機UID</string>
+	<key>Local VPN</key>
+	<string>本機VPN</string>
+	<key>Local certificate deactivated.</key>
+	<string>本機憑證已停用。</string>
+	<key>Logs Menu</key>
+	<string>記錄選單</string>
+	<key>Lost connection to SideStore.</key>
+	<string>與SideStore連線中斷</string>
+	<key>MINIMUXER BACKEND</key>
+	<string>minimuxer 後端</string>
+	<key>Mac mini (M2 Pro, 2023)</key>
+	<string>Mac mini(M2 Pro,2023)</string>
+	<key>MacBook Air (15-inch, M2, 2023)</key>
+	<string>MacBook Air(15吋,M2,2023)</string>
+	<key>MacBook Air (M2, 2022)</key>
+	<string>MacBook Air(M2,2022)</string>
+	<key>MacBook Pro (13-inch, M2, 2022)</key>
+	<string>MacBook Pro(13吋,M2,2022)</string>
+	<key>MacBook Pro (14-inch, 2021)</key>
+	<string>MacBook Pro(14吋,2021)</string>
+	<key>MacBook Pro (14-inch, 2023)</key>
+	<string>MacBook Pro(14吋,2023)</string>
+	<key>MacBook Pro (14-inch, Nov 2023)</key>
+	<string>MacBook Pro(14吋,2023/11)</string>
+	<key>MacBook Pro (16-inch, 2021)</key>
+	<string>MacBook Pro(16吋,2021)</string>
+	<key>MacBook Pro (16-inch, 2023)</key>
+	<string>MacBook Pro(16吋,2023)</string>
+	<key>MacBook Pro (16-inch, Nov 2023)</key>
+	<string>MacBook Pro(16吋,2023/11)</string>
+	<key>Machine ID</key>
+	<string>機器ID</string>
+	<key>Machine Identifier</key>
+	<string>機器識別碼</string>
+	<key>Machine Name</key>
+	<string>機器名稱</string>
+	<key>Make sure you're connected to a local network.</key>
+	<string>請確認你已連接到區域網路。</string>
+	<key>Managed By</key>
+	<string>管理者</string>
+	<key>Manual (Portal)</key>
+	<string>手動(網站)</string>
+	<key>Manual Configuration</key>
+	<string>手動設定</string>
+	<key>Manual Override</key>
+	<string>手動覆寫</string>
+	<key>Matter Device Commissioning</key>
+	<string>Matter裝置配置</string>
+	<key>Matter Smart Home Device</key>
+	<string>Matter智慧家庭裝置</string>
+	<key>Message Queuing Telemetry Transport (MQTT)</key>
+	<string>訊息佇列遙測傳輸(MQTT)</string>
+	<key>Min OS Version</key>
+	<string>最低OS版本</string>
+	<key>Minimum OS</key>
+	<string>最低OS</string>
+	<key>Minimuxer Verbose Logging</key>
+	<string>Minimuxer詳細記錄</string>
+	<key>My Apps</key>
+	<string>我的 App</string>
+	<key>NFC Tag Reading</key>
+	<string>NFC標籤讀取</string>
+	<key>Name</key>
+	<string>名稱</string>
+	<key>Name (A to Z)</key>
+	<string>名稱（A 到 Z）</string>
+	<key>Name (Z to A)</key>
+	<string>名稱（Z 到 A）</string>
+	<key>Name (e.g. My App)</key>
+	<string>名稱（例如 My App）</string>
+	<key>Name (e.g. Shared Storage)</key>
+	<string>名稱（例如 Shared Storage）</string>
+	<key>Name: </key>
+	<string>名稱： </string>
+	<key>Neon Violet</key>
+	<string>霓虹紫</string>
+	<key>Network Connection Error</key>
+	<string>網路連線錯誤</string>
+	<key>Network Connectivity</key>
+	<string>網路連線</string>
+	<key>Network Discovery</key>
+	<string>網路探索</string>
+	<key>Network Extensions</key>
+	<string>網路延伸功能</string>
+	<key>Network File System</key>
+	<string>網路檔案系統</string>
+	<key>New &amp; Updated</key>
+	<string>新增/更新</string>
+	<key>New Certificate</key>
+	<string>新憑證</string>
+	<key>New Profile</key>
+	<string>新描述檔</string>
+	<key>News</key>
+	<string>新聞</string>
+	<key>No App Groups available on this team. Create an App Group first.</key>
+	<string>此團隊沒有可用的 App 群組。請先建立 App 群組。</string>
+	<key>No App Groups found on Developer Portal.</key>
+	<string>Developer Portal上找不到App群組。</string>
+	<key>No App IDs found. Create an App ID first.</key>
+	<string>找不到 App ID。請先建立 App ID。</string>
+	<key>No App IDs registered on Developer Portal.</key>
+	<string>Developer Portal無App ID。</string>
+	<key>No Apps</key>
+	<string>無App</string>
+	<key>No Bonjour services are currently advertised in this domain.</key>
+	<string>此網域目前沒有公告任何 Bonjour 服務。</string>
+	<key>No Connection</key>
+	<string>沒有連線</string>
+	<key>No Domains Found</key>
+	<string>找不到網域</string>
+	<key>No Errors</key>
+	<string>無錯誤</string>
+	<key>No Instances Found</key>
+	<string>找不到實例</string>
+	<key>No Internet Connection</key>
+	<string>無網際網路連線</string>
+	<key>No Refresh Attempts</key>
+	<string>無重整嘗試</string>
+	<key>No Services Found</key>
+	<string>找不到服務</string>
+	<key>No Signing Certificates</key>
+	<string>沒有簽署憑證</string>
+	<key>No Updates Available</key>
+	<string>沒有可用更新</string>
+	<key>No active interfaces scanned.</key>
+	<string>未掃描到使用中的介面。</string>
+	<key>No active local certificate found.</key>
+	<string>找不到有效的本機憑證。</string>
+	<key>No active local interfaces detected.</key>
+	<string>未偵測到使用中的本機介面。</string>
+	<key>No cached internal apps.</key>
+	<string>沒有快取的內部 App。</string>
+	<key>No certificates found on this team.</key>
+	<string>此團隊中找不到任何憑證。</string>
+	<key>No devices are currently advertising this service.</key>
+	<string>目前沒有裝置公告此服務。</string>
+	<key>No exported resigned apps.</key>
+	<string>沒有已匯出的重新簽署 App。</string>
+	<key>No fetched headers found</key>
+	<string>找不到取得的標頭</string>
+	<key>No files or subfolders found in this directory.</key>
+	<string>此目錄中沒有檔案或子資料夾。</string>
+	<key>No local certificates found.</key>
+	<string>找不到本機憑證。</string>
+	<key>No matching App Groups found.</key>
+	<string>找不到符合App群組。</string>
+	<key>No matching App IDs found.</key>
+	<string>找不到符合App ID。</string>
+	<key>No matching certificates found.</key>
+	<string>找不到符合的憑證。</string>
+	<key>No matching devices found.</key>
+	<string>找不到符合的裝置</string>
+	<key>No pairing targets found via Bonjour.</key>
+	<string>透過 Bonjour 找不到配對目標。</string>
+	<key>No registered devices found on this team.</key>
+	<string>此團隊中找不到已註冊的裝置。</string>
+	<key>No results</key>
+	<string>無結果</string>
+	<key>No sealed files found</key>
+	<string>找不到密封檔案</string>
+	<key>No servers available.</key>
+	<string>沒有可用伺服器</string>
+	<key>No special features enabled for this App ID.</key>
+	<string>此 App ID 未啟用任何特殊功能。</string>
+	<key>None</key>
+	<string>無</string>
+	<key>Not Available</key>
+	<string>無法使用</string>
+	<key>Not Mounted (JIT unavailable)</key>
+	<string>未掛載(無法用JIT)</string>
+	<key>Note: </key>
+	<string>注意： </string>
+	<key>OK</key>
+	<string>好</string>
+	<key>OS Version</key>
+	<string>OS版本</string>
+	<key>Omit</key>
+	<string>略過</string>
+	<key>On-Device Anisette</key>
+	<string>裝置端Anisette</string>
+	<key>One-Time Password (OTP)</key>
+	<string>一次性密碼(OTP)</string>
+	<key>Open Apple Account</key>
+	<string>開啟Apple帳號</string>
+	<key>Open Developer Account</key>
+	<string>開啟開發者帳號</string>
+	<key>Open SideStore</key>
+	<string>打開 SideStore</string>
+	<key>Operations Logging</key>
+	<string>操作記錄</string>
+	<key>Operations Logging Control</key>
+	<string>操作記錄控制</string>
+	<key>Optional</key>
+	<string>選用</string>
+	<key>Options</key>
+	<string>選項</string>
+	<key>Organizational Unit</key>
+	<string>組織單位</string>
+	<key>Other Entitlements</key>
+	<string>其他權限</string>
+	<key>Other Options…</key>
+	<string>其他選項…</string>
+	<key>Override Peer IP</key>
+	<string>覆寫對等IP</string>
+	<key>Override Status</key>
+	<string>覆寫狀態</string>
+	<key>Owner Name</key>
+	<string>擁有者</string>
+	<key>PAIRING CODE</key>
+	<string>配對代碼</string>
+	<key>PASSWORD</key>
+	<string>密碼</string>
+	<key>PIPELINE STEPS</key>
+	<string>流程步驟</string>
+	<key>PRECISE COLOR METRICS</key>
+	<string>精確色彩數值</string>
+	<key>PRESET THEMES</key>
+	<string>預設主題</string>
+	<key>PRIMARY CLIENT HEADERS</key>
+	<string>主要用戶端標頭</string>
+	<key>Pair</key>
+	<string>配對</string>
+	<key>Pairable Host</key>
+	<string>可配對</string>
+	<key>Pairing Failed</key>
+	<string>配對失敗</string>
+	<key>Pairing File Reset</key>
+	<string>重置配對檔</string>
+	<key>Pairing File Reseted</key>
+	<string>配對檔已重置</string>
+	<key>Pairing Required</key>
+	<string>需要配對</string>
+	<key>Pairing file</key>
+	<string>配對檔案</string>
+	<key>Parse Error</key>
+	<string>解析錯誤</string>
+	<key>Password</key>
+	<string>密碼</string>
+	<key>Paste your PEM-formatted private key below, or import it from a text file.</key>
+	<string>在下方貼上 PEM 格式的私密金鑰，或從文字檔匯入。</string>
+	<key>Performing Diagnostic Check...</key>
+	<string>正在執行診斷檢查...</string>
+	<key>Permission Checks</key>
+	<string>權限檢查</string>
+	<key>Permissions</key>
+	<string>權限</string>
+	<key>Persistent store URL not found</key>
+	<string>找不到永久儲存URL</string>
+	<key>Personal VPN</key>
+	<string>個人VPN</string>
+	<key>Phone Call</key>
+	<string>電話</string>
+	<key>Phone Call (Recommended)</key>
+	<string>電話(建議)</string>
+	<key>Photo &amp; Video</key>
+	<string>照片/影片</string>
+	<key>Platform Name</key>
+	<string>平台名稱</string>
+	<key>Please connect to Wi-Fi before attempting further operations.</key>
+	<string>請先連接Wi-Fi再進行操作。</string>
+	<key>Please enter a password for the certificate.</key>
+	<string>請輸入憑證的密碼。</string>
+	<key>Please enter your Apple ID password to complete sign-in.</key>
+	<string>請輸入你的 Apple ID 密碼以完成登入。</string>
+	<key>Please try again later.</key>
+	<string>請稍後再試。</string>
+	<key>Plex Media Server</key>
+	<string>Plex媒體服務</string>
+	<key>Portal ID</key>
+	<string>網站ID</string>
+	<key>Prefer App Bundle</key>
+	<string>偏好App套件</string>
+	<key>Prefer Resigned IPA</key>
+	<string>偏好重簽的IPA</string>
+	<key>Preflight Checks</key>
+	<string>預先檢查</string>
+	<key>Prepare App Extension Bundle IDs</key>
+	<string>準備App延伸功能套件ID</string>
+	<key>Privacy Permission</key>
+	<string>隱私權限</string>
+	<key>Private Documents</key>
+	<string>私人文件</string>
+	<key>Private Key Data</key>
+	<string>私密金鑰資料</string>
+	<key>Profile Created</key>
+	<string>描述檔建立</string>
+	<key>Profile Details</key>
+	<string>描述檔詳細資訊</string>
+	<key>Profile Expires</key>
+	<string>描述檔到期</string>
+	<key>Profile Information</key>
+	<string>描述檔資訊</string>
+	<key>Profile Metadata</key>
+	<string>描述檔中繼資料</string>
+	<key>Profile Name</key>
+	<string>描述檔名稱</string>
+	<key>Profile Type</key>
+	<string>描述檔類型</string>
+	<key>Profile identifier is missing</key>
+	<string>缺少描述檔識別碼</string>
+	<key>Profile identifier missing</key>
+	<string>缺少描述檔識別碼</string>
+	<key>Profiles</key>
+	<string>描述檔</string>
+	<key>Prompt AppExtns Customization</key>
+	<string>詢問 App 擴充功能自訂</string>
+	<key>Protocol Version</key>
+	<string>協定版本</string>
+	<key>Provisioning Profile</key>
+	<string>佈建描述檔</string>
+	<key>Provisioning Profiles</key>
+	<string>佈建描述檔</string>
+	<key>Public + Private Keys</key>
+	<string>公鑰+私鑰</string>
+	<key>Public Key</key>
+	<string>公鑰</string>
+	<key>Public Keys Only</key>
+	<string>僅限公鑰</string>
+	<key>Purge All Profiles?</key>
+	<string>要清除所有描述檔嗎？</string>
+	<key>Push Notifications</key>
+	<string>推播通知</string>
+	<key>Queries Schemes</key>
+	<string>查詢的 Scheme</string>
+	<key>Quick Actions</key>
+	<string>快速動作</string>
+	<key>RAW CONFIGURATION JSON</key>
+	<string>原始設定JSON</string>
+	<key>REFRESHING APPS</key>
+	<string>正在重整App</string>
+	<key>REMOTE SERVER SYNC</key>
+	<string>遠端伺服同步</string>
+	<key>RGB Format</key>
+	<string>RGB格式</string>
+	<key>Raw Dump</key>
+	<string>原始傾印</string>
+	<key>Raw Inspection</key>
+	<string>原始檢視</string>
+	<key>Raw JSON</key>
+	<string>原始 JSON</string>
+	<key>Raw Type Identifier</key>
+	<string>原始類型ID</string>
+	<key>Ready to pair</key>
+	<string>可以配對</string>
+	<key>Real Time Streaming Protocol (RTSP)</key>
+	<string>即時串流協定(RTSP)</string>
+	<key>Recommended Sources</key>
+	<string>推薦的來源</string>
+	<key>Recovery Suggestion</key>
+	<string>回復建議</string>
+	<key>Refresh</key>
+	<string>重整</string>
+	<key>Refresh %@</key>
+	<string>重整%@</string>
+	<key>Refresh %@ Failed</key>
+	<string>重整%@失敗</string>
+	<key>Refresh All</key>
+	<string>全部重整</string>
+	<key>Refresh All Apps</key>
+	<string>重整所有App</string>
+	<key>Refresh App</key>
+	<string>重整App</string>
+	<key>Refresh Apps via Widget</key>
+	<string>用Widget重整App</string>
+	<key>Refresh Attempts</key>
+	<string>重整紀錄</string>
+	<key>Refresh Device Cache (/re/)</key>
+	<string>重整裝置快取（/re/）</string>
+	<key>Refresh my apps</key>
+	<string>重整我的App</string>
+	<key>Refreshed Apps</key>
+	<string>已重整App</string>
+	<key>Refreshed Date</key>
+	<string>重整日期</string>
+	<key>Register</key>
+	<string>註冊</string>
+	<key>Register App ID</key>
+	<string>註冊 App ID</string>
+	<key>Register Device</key>
+	<string>註冊裝置</string>
+	<key>Registered Devices</key>
+	<string>已註冊的裝置</string>
+	<key>Registered Port</key>
+	<string>註冊埠</string>
+	<key>Reload All Widgets</key>
+	<string>重新載入Widget</string>
+	<key>Reloaded All Widgets</key>
+	<string>已重載Widget</string>
+	<key>Remote App (Apple TV Remote)</key>
+	<string>遠端App(Apple TV遙控器)</string>
+	<key>Remote Audio Output Protocol (AirTunes)</key>
+	<string>遠端音訊輸出協定(AirTunes)</string>
+	<key>Remote Debug Link</key>
+	<string>遠端偵錯</string>
+	<key>Remote Device</key>
+	<string>遠端裝置</string>
+	<key>Remote Endpoint</key>
+	<string>遠端端點</string>
+	<key>Remote Endpoint IP</key>
+	<string>遠端端點IP</string>
+	<key>Remote Frame Buffer (VNC)</key>
+	<string>遠端影格緩衝(VNC)</string>
+	<key>Remote Pairing</key>
+	<string>遠端配對</string>
+	<key>Remote Pairing (Pairable Host)</key>
+	<string>遠端配對(可配對主機)</string>
+	<key>Remote Pairing Tunnel</key>
+	<string>遠端配對通道</string>
+	<key>Remote Server</key>
+	<string>遠端主機</string>
+	<key>Remote Server Sync</key>
+	<string>遠端伺服器同步</string>
+	<key>Remove %@ Failed</key>
+	<string>移除%@失敗</string>
+	<key>Remove App</key>
+	<string>移除App</string>
+	<key>Remove App Extensions</key>
+	<string>移除App延伸功能</string>
+	<key>Remove App Group</key>
+	<string>移除 App 群組</string>
+	<key>Remove Backup Data</key>
+	<string>移除備份資料</string>
+	<key>Remove Icon</key>
+	<string>刪圖像</string>
+	<key>Remove Imported</key>
+	<string>移除已匯入項目</string>
+	<key>Remove Source</key>
+	<string>移除來源</string>
+	<key>Remove “%@” from SideStore?</key>
+	<string>要從SideStore移除「%@」?</string>
+	<key>Rename</key>
+	<string>重新命名</string>
+	<key>Rename Item</key>
+	<string>改名稱</string>
+	<key>Requester Email</key>
+	<string>要求者電郵</string>
+	<key>Requester: </key>
+	<string>請求者： </string>
+	<key>Required for JIT on iOS 17+</key>
+	<string>iOS 17 以上的 JIT 必需</string>
+	<key>Resend SMS</key>
+	<string>重送SMS</string>
+	<key>Reset</key>
+	<string>重置</string>
+	<key>Reset &amp; Sign Out</key>
+	<string>重置並登出</string>
+	<key>Reset Catalog</key>
+	<string>重置目錄</string>
+	<key>Reset Certificate</key>
+	<string>重置憑證</string>
+	<key>Reset Pairing File</key>
+	<string>重設配對檔</string>
+	<key>Reset Source to Default</key>
+	<string>將來源重置為預設值</string>
+	<key>Reset adi.pb</key>
+	<string>重置 adi.pb</string>
+	<key>Reset to Defaults</key>
+	<string>重置為預設值</string>
+	<key>Reset to Defaults?</key>
+	<string>要重置為預設值嗎？</string>
+	<key>Reset to SideStore Classic</key>
+	<string>重置為 SideStore 經典主題</string>
+	<key>Reset to default configuration.</key>
+	<string>重設為預設設定。</string>
+	<key>Resign %@ Failed</key>
+	<string>重簽%@失敗</string>
+	<key>Resign App</key>
+	<string>重簽App</string>
+	<key>Resign Later</key>
+	<string>稍後重簽</string>
+	<key>Resign Now</key>
+	<string>立即重簽</string>
+	<key>Resign SideStore</key>
+	<string>重簽 SideStore</string>
+	<key>Resign app cancelled by user.</key>
+	<string>使用者取消重簽App。</string>
+	<key>Resolution Failed</key>
+	<string>解析失敗</string>
+	<key>Resolution Mode</key>
+	<string>解析模式</string>
+	<key>Resolved Address</key>
+	<string>解析後的位址</string>
+	<key>Resolving IP address…</key>
+	<string>正在解析 IP 位址⋯</string>
+	<key>Resolving service…</key>
+	<string>正在解析服務⋯</string>
+	<key>Resources</key>
+	<string>資源</string>
+	<key>Restart Now</key>
+	<string>立即重新啟動</string>
+	<key>Restart Required</key>
+	<string>需要重新啟動</string>
+	<key>Restore %@ Failed</key>
+	<string>回復%@失敗</string>
+	<key>Restore App Data</key>
+	<string>回復App資料</string>
+	<key>Restore Backup</key>
+	<string>回復備份</string>
+	<key>Restore Previous Backup</key>
+	<string>回復先前的備份</string>
+	<key>Retry</key>
+	<string>重試</string>
+	<key>Retry Connection</key>
+	<string>重試連線</string>
+	<key>Retrying...</key>
+	<string>正在重試⋯</string>
+	<key>Reveal Details</key>
+	<string>顯示詳細</string>
+	<key>Review Permissions</key>
+	<string>檢查權限</string>
+	<key>Revoke</key>
+	<string>撤銷</string>
+	<key>Revoke Certificate</key>
+	<string>撤銷憑證</string>
+	<key>Revoke Certificate on Portal</key>
+	<string>在開發者網站撤銷憑證</string>
+	<key>Revoke Certificate?</key>
+	<string>要撤銷憑證嗎？</string>
+	<key>Revoke Certificates</key>
+	<string>撤銷憑證</string>
+	<key>Revoke and Resign Now</key>
+	<string>立即撤銷並重簽</string>
+	<key>Revoking a certificate permanently invalidates it on Apple's servers. Any provisioning profiles tied exclusively to this certificate may need to be re-generated.</key>
+	<string>撤銷憑證會使其在 Apple 伺服器上永久失效。僅與此憑證綁定的佈建描述檔可能需要重新產生。</string>
+	<key>Root CA</key>
+	<string>根CA</string>
+	<key>Rotate Logs on Startup</key>
+	<string>啟動時輪替記錄</string>
+	<key>Rotate Widget Log</key>
+	<string>輪替Widget</string>
+	<key>Routing Info</key>
+	<string>路由資訊</string>
+	<key>SHA-1 Fingerprint</key>
+	<string>SHA-1 指紋</string>
+	<key>SHA-1 with RSA</key>
+	<string>RSA SHA-1</string>
+	<key>SHA-256 Fingerprint</key>
+	<string>SHA-256 指紋</string>
+	<key>SHA-256 with RSA</key>
+	<string>RSA SHA-256</string>
+	<key>SIDESIGN</key>
+	<string>SideSign</string>
+	<key>SIGBUS (Bus Error)</key>
+	<string>SIGBUS(匯流排)</string>
+	<key>SIGILL (Illegal Instruction)</key>
+	<string>SIGILL(非法指令)</string>
+	<key>SIGN OUT</key>
+	<string>登出</string>
+	<key>SIGSEGV (Segmentation Fault)</key>
+	<string>SIGSEGV(區段錯誤)</string>
+	<key>SIGTRAP (Trace Trap)</key>
+	<string>SIGTRAP(追蹤)</string>
+	<key>SMB File Sharing</key>
+	<string>SMB檔案分享</string>
+	<key>SN: </key>
+	<string>序號： </string>
+	<key>SOURCES DATA</key>
+	<string>來源資料</string>
+	<key>SSH Remote Login Protocol</key>
+	<string>SSH遠端登入協定</string>
+	<key>STANDALONE FEATURES</key>
+	<string>獨立功能</string>
+	<key>STANDALONE STEPS</key>
+	<string>獨立步驟</string>
+	<key>SUPPORT US</key>
+	<string>贊助</string>
+	<key>Same Certificate</key>
+	<string>相同憑證</string>
+	<key>Sapphire Blue</key>
+	<string>藍寶石藍</string>
+	<key>Save</key>
+	<string>儲存</string>
+	<key>Save Changes (Regenerate Profile)</key>
+	<string>儲存變更（重新產生描述檔）</string>
+	<key>Save Group Associations</key>
+	<string>儲存群組關聯</string>
+	<key>Save Overrides</key>
+	<string>儲存覆寫設定</string>
+	<key>Save Raw JSON</key>
+	<string>儲存原始 JSON</string>
+	<key>Save as Overrides</key>
+	<string>儲存為覆寫設定</string>
+	<key>Schedule Expiration Warning</key>
+	<string>排程到期警告</string>
+	<key>Scroll to Bottom</key>
+	<string>捲動到最底部</string>
+	<key>Seal</key>
+	<string>封印</string>
+	<key>Search</key>
+	<string>搜尋</string>
+	<key>Search App Groups</key>
+	<string>搜尋App群組</string>
+	<key>Search App IDs</key>
+	<string>搜尋App ID</string>
+	<key>Search Certificates</key>
+	<string>搜尋憑證</string>
+	<key>Search Devices</key>
+	<string>搜尋裝置</string>
+	<key>Search FAQ</key>
+	<string>搜尋FAQ</string>
+	<key>Search Profiles</key>
+	<string>搜尋描述檔</string>
+	<key>Search files</key>
+	<string>搜尋檔案</string>
+	<key>Search files &amp; folders</key>
+	<string>搜尋檔案/資料夾</string>
+	<key>Search keys</key>
+	<string>搜尋金鑰</string>
+	<key>Search sealed files or rules</key>
+	<string>搜尋密封檔案或規則</string>
+	<key>Searching for domains…</key>
+	<string>正在搜尋網域…</string>
+	<key>Searching for instances…</key>
+	<string>正在搜尋實例…</string>
+	<key>Searching for service types…</key>
+	<string>正在搜尋服務類型…</string>
+	<key>Searching local network for devices…</key>
+	<string>正在區域網路中搜尋裝置⋯</string>
+	<key>Searching…</key>
+	<string>正在搜尋⋯</string>
+	<key>Secure File Transfer Protocol over SSH</key>
+	<string>SSH安全檔案傳輸協定</string>
+	<key>Secure WebSocket Connection</key>
+	<string>安全WebSocket連線</string>
+	<key>See All</key>
+	<string>全部</string>
+	<key>Select</key>
+	<string>選擇</string>
+	<key>Select All</key>
+	<string>全選</string>
+	<key>Select App</key>
+	<string>選擇App</string>
+	<key>Select Device To Pair</key>
+	<string>選擇配對裝置</string>
+	<key>Select File</key>
+	<string>選檔案</string>
+	<key>Select Files</key>
+	<string>選擇檔案</string>
+	<key>Select Phone Number</key>
+	<string>選擇電話號碼</string>
+	<key>Select Server Interface</key>
+	<string>選擇伺服器介面</string>
+	<key>Select a Team</key>
+	<string>選擇團隊</string>
+	<key>Select devices allowed to run apps with this profile, or enter a custom Device ID / UDID.</key>
+	<string>選擇可使用此描述檔執行 App 的裝置，或輸入自訂裝置 ID / UDID。</string>
+	<key>Select registered test devices that can install apps signed with this profile.</key>
+	<string>選擇可安裝以此描述檔簽署之 App 的已註冊測試裝置。</string>
+	<key>Select the App Groups to associate with this App ID, then tap Save.</key>
+	<string>選擇要與此 App ID 關聯的 App 群組，然後點一下「儲存」。</string>
+	<key>Select which certificates are authorized to sign with this profile, or add custom certificate IDs.</key>
+	<string>選擇哪些憑證獲授權以此描述檔簽署，或新增自訂憑證 ID。</string>
+	<key>Select which certificates are permitted to sign applications with this profile.</key>
+	<string>選擇哪些憑證可使用此描述檔簽署 App。</string>
+	<key>Send Email</key>
+	<string>寄信</string>
+	<key>Send Feedback</key>
+	<string>傳送意見回饋</string>
+	<key>Serial Number</key>
+	<string>序號</string>
+	<key>Serial Number (dec)</key>
+	<string>序號(十進位)</string>
+	<key>Serial Number (hex)</key>
+	<string>序號(16進位)</string>
+	<key>Serial: </key>
+	<string>序號： </string>
+	<key>Server Address</key>
+	<string>伺服器位址</string>
+	<key>Server Catalog Source</key>
+	<string>伺服器目錄來源</string>
+	<key>Server List URL</key>
+	<string>伺服器列表 URL</string>
+	<key>Service Details</key>
+	<string>服務詳細資訊</string>
+	<key>Service Resolved</key>
+	<string>已解析服務</string>
+	<key>Services Version</key>
+	<string>服務版本</string>
+	<key>Session Initiation Protocol (SIP over TCP)</key>
+	<string>工作階段初始協定(SIP/TCP)</string>
+	<key>Session Initiation Protocol (SIP over UDP)</key>
+	<string>工作階段初始協定(SIP/UDP)</string>
+	<key>Set &amp; Resign</key>
+	<string>套用重簽</string>
+	<key>Set Certificate</key>
+	<string>設定憑證</string>
+	<key>Set Certificate Confirmation</key>
+	<string>設定憑證確認</string>
+	<key>Set a password to encrypt the exported .p12 certificate file.</key>
+	<string>設定密碼以加密匯出的 .p12 憑證檔案。</string>
+	<key>Settings</key>
+	<string>設定</string>
+	<key>Share</key>
+	<string>分享</string>
+	<key>Show Failed</key>
+	<string>顯示失敗項目</string>
+	<key>Show Hidden</key>
+	<string>含隱藏</string>
+	<key>Show WireGuard Settings</key>
+	<string>顯示WireGuard設定</string>
+	<key>SideJITServer Detected</key>
+	<string>偵測到SideJITServer</string>
+	<key>SideJITServer attaches Apple's debugserver service on macOS to running apps on iOS 17+ over local Wi-Fi or USB.</key>
+	<string>SideJITServer 會透過區域 Wi-Fi 或 USB，將 macOS 上 Apple 的 debugserver 服務附加到 iOS 17 以上正在執行的 App。</string>
+	<key>SideSign Client Configuration</key>
+	<string>SideSign 用戶端設定</string>
+	<key>SideSign Config</key>
+	<string>SideSign 設定</string>
+	<key>SideSign Verbose Logging</key>
+	<string>SideSign詳細記錄</string>
+	<key>SideStore Backup App</key>
+	<string>SideStore備份App</string>
+	<key>SideStore Beta Feedback</key>
+	<string>SideStore測試回饋</string>
+	<key>SideStore Expiring Soon</key>
+	<string>SideStore即將到期</string>
+	<key>SideStore Offical</key>
+	<string>SideStore官方</string>
+	<key>SideStore Ready</key>
+	<string>SideStore 已就緒</string>
+	<key>SideStore Verbose Logging</key>
+	<string>SideStore詳細記錄</string>
+	<key>SideStore Version</key>
+	<string>SideStore版本</string>
+	<key>SideStore cannot delete itself.</key>
+	<string>SideStore無法刪除自己。</string>
+	<key>SideStore has expired. Please refresh or reinstall the app.</key>
+	<string>SideStore已過期，請重整或重新安裝。</string>
+	<key>SideStore will expire in 24 hours. Open the app and refresh it to prevent it from expiring.</key>
+	<string>SideStore將在24小時後過期，請開啟App並重整以防止過期。</string>
+	<key>SideStore will expire in 6 hours! Refresh now to prevent expiration.</key>
+	<string>SideStore將在6小時後過期！請立即重整以防止過期。</string>
+	<key>SideStore.conf missing!</key>
+	<string>缺少SideStore.conf!</string>
+	<key>Sideload IPA</key>
+	<string>側載IPA</string>
+	<key>Sign In</key>
+	<string>登入</string>
+	<key>Sign Out</key>
+	<string>登出</string>
+	<key>Sign in</key>
+	<string>登入</string>
+	<key>Sign in with Apple ID</key>
+	<string>使用 Apple ID 登入</string>
+	<key>Sign in with your Apple ID to get started.</key>
+	<string>使用 Apple ID 登入以開始使用。</string>
+	<key>Signature &amp; Public Key Details</key>
+	<string>簽章與公開金鑰詳細資訊</string>
+	<key>Signature Algorithm</key>
+	<string>簽章演算法</string>
+	<key>Signing Rules</key>
+	<string>簽署規則</string>
+	<key>Skip &amp; Continue</key>
+	<string>略過並繼續</string>
+	<key>Skip Uncopyable Backup Files</key>
+	<string>略過無法拷貝的檔案</string>
+	<key>Sleep Proxy Server</key>
+	<string>睡眠代理服務</string>
+	<key>Software Licenses</key>
+	<string>軟體授權</string>
+	<key>Some sources were unable to load</key>
+	<string>部分來源無法載入</string>
+	<key>Sonos Speaker System</key>
+	<string>Sonos揚聲器系統</string>
+	<key>Sort By</key>
+	<string>排序方式</string>
+	<key>Sort Certificates</key>
+	<string>排序憑證</string>
+	<key>Sort by…</key>
+	<string>排序…</string>
+	<key>Source File</key>
+	<string>來源檔</string>
+	<key>Source Line</key>
+	<string>來源行</string>
+	<key>Source Name</key>
+	<string>來源名稱</string>
+	<key>Source store app has no versions</key>
+	<string>來源App沒有任何版本</string>
+	<key>Sources</key>
+	<string>來源</string>
+	<key>Spatial Remote Playback Link TLS</key>
+	<string>空間遠端播放TLS連結</string>
+	<key>Stage App</key>
+	<string>暫存App</string>
+	<key>Stage Backup App</key>
+	<string>暫存備份App</string>
+	<key>Start Backup?</key>
+	<string>開始備份?</string>
+	<key>Start EMProxy</key>
+	<string>啟動 EMProxy</string>
+	<key>Start Pairing Server</key>
+	<string>啟動配對伺服器</string>
+	<key>Started DatabaseManager.</key>
+	<string>DatabaseManager已啟動</string>
+	<key>Started EMProxy</key>
+	<string>EMProxy啟動</string>
+	<key>Starting DatabaseManager...</key>
+	<string>啟動DatabaseManager...</string>
+	<key>Status</key>
+	<string>狀態</string>
+	<key>Status: </key>
+	<string>狀態： </string>
+	<key>Stop EMProxy</key>
+	<string>停止 EMProxy</string>
+	<key>Stop Pairing Server</key>
+	<string>停止配對伺服器</string>
+	<key>Stopped EMProxy</key>
+	<string>EMProxy停止</string>
+	<key>Storage Explorer</key>
+	<string>儲存空間瀏覽器</string>
+	<key>Storage Explorer Error</key>
+	<string>儲存空間瀏覽器錯誤</string>
+	<key>Success</key>
+	<string>成功</string>
+	<key>Suffix (R) indicates the certificate is registered remotely on Apple's developer portal.</key>
+	<string>後綴 (R) 表示該憑證已在 Apple 開發者網站遠端註冊。</string>
+	<key>Sunset Crimson</key>
+	<string>落日緋紅</string>
+	<key>Support the team</key>
+	<string>支持團隊</string>
+	<key>Support us</key>
+	<string>支持我們</string>
+	<key>Switch</key>
+	<string>切換</string>
+	<key>Switching to App Bundle prioritizes storage efficiency by transferring the app bundle directly without packaging a temporary IPA, but transfer speeds will be noticeably slower.</key>
+	<string>切換為「App 套件」會優先節省儲存空間，直接傳輸 App 套件而不打包暫存 IPA，但傳輸速度會明顯較慢。</string>
+	<key>Switching to Resigned IPA prioritizes install speed (~40% faster) by packaging an uncompressed IPA for fast transfer, but temporarily uses additional disk space during packaging.</key>
+	<string>切換為「重新簽署的 IPA」會優先提升安裝速度（約快 40%），打包未壓縮的 IPA 以快速傳輸，但打包期間會暫時佔用額外的磁碟空間。</string>
+	<key>System Generated Device UUID</key>
+	<string>系統產生的裝置UUID</string>
+	<key>TECHY THINGS</key>
+	<string>技術相關</string>
+	<key>TXT Records:</key>
+	<string>TXT記錄:</string>
+	<key>Tap a permission to learn more.</key>
+	<string>點一下權限以了解更多。</string>
+	<key>Tap to view progress.</key>
+	<string>點按檢視進度。</string>
+	<key>Tap to view source errors.</key>
+	<string>點按檢視來源錯誤</string>
+	<key>Target bundle binary certificate</key>
+	<string>目標套件二進位檔憑證</string>
+	<key>Target signing certificate</key>
+	<string>目標簽署憑證</string>
+	<key>Team App ID</key>
+	<string>團隊 App ID</string>
+	<key>Team Identifier</key>
+	<string>團隊識別碼</string>
+	<key>Team Name</key>
+	<string>團隊名</string>
+	<key>Telnet Remote Login Protocol</key>
+	<string>Telnet遠端登入協定</string>
+	<key>Temporary Directory (tmp)</key>
+	<string>暫存目錄(tmp)</string>
+	<key>Test Connection (Ping)</key>
+	<string>測試連線（Ping）</string>
+	<key>Text Message (SMS)</key>
+	<string>簡訊(SMS)</string>
+	<key>Text Message (SMS) (Recommended)</key>
+	<string>簡訊(SMS)(建議)</string>
+	<key>The app</key>
+	<string>App</string>
+	<key>The app is in an invalid format.</key>
+	<string>App格式無效。</string>
+	<key>The certificate has expired.</key>
+	<string>憑證已過期。</string>
+	<key>The device</key>
+	<string>裝置</string>
+	<key>The operation is forbidden.</key>
+	<string>禁止此操作。</string>
+	<key>The operation timed out.</key>
+	<string>操作逾時。</string>
+	<key>The process</key>
+	<string>程序</string>
+	<key>The requested app</key>
+	<string>要求的App</string>
+	<key>Theme Manager</key>
+	<string>主題管理</string>
+	<key>There are no SideStore sources.</key>
+	<string>沒有任何SideStore來源。</string>
+	<key>This item will be permanently removed.</key>
+	<string>此項目將被永久移除。</string>
+	<key>This will restore the SideSign headers to their default recommended values.</key>
+	<string>這會將 SideSign 標頭還原為預設建議值。</string>
+	<key>This will restore the client headers to the default recommended values.</key>
+	<string>這會將用戶端標頭還原為預設建議值。</string>
+	<key>Thread Mesh Commissioning</key>
+	<string>Thread網狀網路配置</string>
+	<key>Thread Radio Encapsulation Link</key>
+	<string>Thread無線電封裝連結</string>
+	<key>Time Zone</key>
+	<string>時區</string>
+	<key>Timeout (ms)</key>
+	<string>逾時（毫秒）</string>
+	<key>Top Shelf</key>
+	<string>頂層架</string>
+	<key>Total Sealed Files</key>
+	<string>密封檔案總數</string>
+	<key>Total Space:</key>
+	<string>總空間：</string>
+	<key>Try Again</key>
+	<string>重試</string>
+	<key>Tunnel IP</key>
+	<string>通道IP</string>
+	<key>Tunnel Iface IP</key>
+	<string>通道介面IP</string>
+	<key>Tunnel Peer IP</key>
+	<string>通道對等IP</string>
+	<key>Type</key>
+	<string>類型</string>
+	<key>Type Name</key>
+	<string>類型名</string>
+	<key>Type Name: </key>
+	<string>類型名稱： </string>
+	<key>Type: </key>
+	<string>類型： </string>
+	<key>UDID is a 25-character or 40-character unique device identifier.</key>
+	<string>UDID 是 25 或 40 個字元的唯一裝置識別碼。</string>
+	<key>URL is nil</key>
+	<string>URL為nil</string>
+	<key>URL of the JSON file containing registered Anisette servers. Press and hold row to export.</key>
+	<string>包含已註冊 Anisette 伺服器的 JSON 檔案 URL。按住此列即可匯出。</string>
+	<key>Unable to Add Source</key>
+	<string>無法加入來源</string>
+	<key>Unable to Change App Icon</key>
+	<string>無法更改App圖像</string>
+	<key>Unable to Check for Updates</key>
+	<string>無法檢查更新</string>
+	<key>Unable to Clear Cache</key>
+	<string>無法清除快取</string>
+	<key>Unable to Fetch Apps</key>
+	<string>無法取得App</string>
+	<key>Unable to Fetch News</key>
+	<string>無法取得新聞</string>
+	<key>Unable to Launch SideStore</key>
+	<string>無法開啟SideStore</string>
+	<key>Unable to Refresh Store</key>
+	<string>無法重整商店</string>
+	<key>Unable to Remove Source</key>
+	<string>無法移除來源</string>
+	<key>Unable to encode JSON as UTF-8.</key>
+	<string>無法將JSON編碼為UTF-8。</string>
+	<key>Unable to get UDID</key>
+	<string>無法取得UDID</string>
+	<key>Underlying Error</key>
+	<string>底層錯誤</string>
+	<key>Underlying Errors</key>
+	<string>底層錯誤</string>
+	<key>Uninstall from device</key>
+	<string>從裝置解除安裝</string>
+	<key>Unknown App</key>
+	<string>未知App</string>
+	<key>Unknown Custom Team</key>
+	<string>未知自訂團隊</string>
+	<key>Unknown Source</key>
+	<string>未知來源</string>
+	<key>Unknown Type</key>
+	<string>未知類型</string>
+	<key>Unsupported Update Available</key>
+	<string>有不支援的更新</string>
+	<key>Unsupported Updates Available</key>
+	<string>有不支援的更新</string>
+	<key>Unsupported iOS</key>
+	<string>不支援的 iOS</string>
+	<key>Unsupported iOS Version</key>
+	<string>不支援的iOS版本</string>
+	<key>Update</key>
+	<string>更新</string>
+	<key>Update %@</key>
+	<string>更新%@</string>
+	<key>Update %@ Failed</key>
+	<string>更新%@失敗</string>
+	<key>Update App Certificate</key>
+	<string>更新App憑證</string>
+	<key>Updating sources…</key>
+	<string>正在更新來源</string>
+	<key>Use Local VPN</key>
+	<string>使用本機 VPN</string>
+	<key>Use Main Profie</key>
+	<string>用主描述檔</string>
+	<key>User Configuration</key>
+	<string>使用者設定</string>
+	<key>User Customization</key>
+	<string>使用者自訂</string>
+	<key>User Customizations</key>
+	<string>使用者自訂</string>
+	<key>Uses Main Profile</key>
+	<string>用主描述檔</string>
+	<key>VNC Remote Desktop</key>
+	<string>VNC遠端桌面</string>
+	<key>VPN Connection Error</key>
+	<string>VPN連線錯誤</string>
+	<key>VPN Tunnel (utun)</key>
+	<string>VPN通道(utun)</string>
+	<key>Valid From</key>
+	<string>生效日</string>
+	<key>Valid Until</key>
+	<string>有效至</string>
+	<key>Validity Days</key>
+	<string>有效天數</string>
+	<key>Validity Period</key>
+	<string>有效期間</string>
+	<key>Validity Progress</key>
+	<string>有效期進度</string>
+	<key>Validity: </key>
+	<string>有效期： </string>
+	<key>Verification Failed</key>
+	<string>驗證失敗</string>
+	<key>Verification Method</key>
+	<string>驗證方式</string>
+	<key>Verify App</key>
+	<string>驗證App</string>
+	<key>Verify Certificate</key>
+	<string>驗證憑證</string>
+	<key>Version </key>
+	<string>版本 </string>
+	<key>Version %@</key>
+	<string>版本%@</string>
+	<key>Version %@%@</key>
+	<string>版本%@%@</string>
+	<key>Version 1 (SHA-1)</key>
+	<string>版本1(SHA-1)</string>
+	<key>Version 2 (SHA-256)</key>
+	<string>版本2(SHA-256)</string>
+	<key>Version Notes</key>
+	<string>版本說明</string>
+	<key>View All</key>
+	<string>全部</string>
+	<key>View All Apps</key>
+	<string>所有App</string>
+	<key>View Error</key>
+	<string>看錯誤</string>
+	<key>View Error Log</key>
+	<string>查看錯誤記錄</string>
+	<key>View Full Mach-O Dump</key>
+	<string>檢視完整 Mach-O 傾印</string>
+	<key>View Mode</key>
+	<string>檢視模式</string>
+	<key>View More Details</key>
+	<string>更多詳細</string>
+	<key>View Provisioned Devices</key>
+	<string>檢視已佈建的裝置</string>
+	<key>View Raw XML</key>
+	<string>檢視原始 XML</string>
+	<key>View Recommended Sources</key>
+	<string>檢視推薦的來源</string>
+	<key>View Refresh Attempts</key>
+	<string>查看重整紀錄</string>
+	<key>Visualization Mode</key>
+	<string>視覺化模式</string>
+	<key>WIDGET OPTIONS</key>
+	<string>WIDGET選項</string>
+	<key>WIREGUARD CONFIGURATION</key>
+	<string>WireGuard 設定</string>
+	<key>Waiting for connection...</key>
+	<string>正在等待連線...</string>
+	<key>Warning</key>
+	<string>警告</string>
+	<key>Warning: Delete App ID?</key>
+	<string>警告:刪除App ID?</string>
+	<key>WebSocket Connection</key>
+	<string>WebSocket連線</string>
+	<key>Welcome to SideStore.</key>
+	<string>歡迎使用 SideStore。</string>
+	<key>Well-Known Port</key>
+	<string>常用埠</string>
+	<key>What are inactive apps?</key>
+	<string>什麼是未啟用App?</string>
+	<key>What's New</key>
+	<string>新功能</string>
+	<key>When SideStore triggers JIT, SideJITServer sends the debug attach signal and enables Just-In-Time execution instantly.</key>
+	<string>當 SideStore 觸發 JIT 時，SideJITServer 會傳送除錯附加訊號，立即啟用即時（Just-In-Time）執行。</string>
+	<key>Why do we need this?</key>
+	<string>為什麼需要這個？</string>
+	<key>Wi-Fi Active</key>
+	<string>Wi-Fi啟用</string>
+	<key>Widget Log</key>
+	<string>小工具記錄</string>
+	<key>Widget Verbose Logging</key>
+	<string>Widget詳細記錄</string>
+	<key>Wipe Database on Next Start</key>
+	<string>下次啟動清除資料庫</string>
+	<key>WireGuard Server Parameters</key>
+	<string>WireGuard 伺服器參數</string>
+	<key>Wireless Accessory Config</key>
+	<string>無線配件設定</string>
+	<key>Wireless Pairing</key>
+	<string>無線配對</string>
+	<key>Within 10-second cooldown window</key>
+	<string>在10秒冷卻時間內</string>
+	<key>World Wide Web (HTTP)</key>
+	<string>全球資訊網(HTTP)</string>
+	<key>World Wide Web (HTTPS)</key>
+	<string>全球資訊網(HTTPS)</string>
+	<key>Would you like to install "%@"?</key>
+	<string>要安裝「%@」嗎?</string>
+	<key>Wrap File Names</key>
+	<string>檔案名稱換行</string>
+	<key>X.509 Fields</key>
+	<string>X.509 欄位</string>
+	<key>Xcode (Team Profile)</key>
+	<string>Xcode(團隊)</string>
+	<key>Xcode Managed</key>
+	<string>Xcode管理</string>
+	<key>Xcode Version</key>
+	<string>Xcode版本</string>
+	<key>Yes (Xcode Cloud)</key>
+	<string>是(Xcode Cloud)</string>
+	<key>You are not signed in.</key>
+	<string>你尚未登入。</string>
+	<key>You can edit the profile name and regenerate the profile with updated certificate or device associations.</key>
+	<string>你可以編輯描述檔名稱，並以更新後的憑證或裝置關聯重新產生描述檔。</string>
+	<key>You cannot use special characters such as @, &amp;, *, ', ", -, .</key>
+	<string>你無法使用特殊字元，例如 @, &amp;, *, ', ", -, .</string>
+	<key>Your Apple ID is used to configure apps so they can be installed on this device. Your credentials will be stored securely in this device's Keychain and sent only to Apple for authentication.</key>
+	<string>你的 Apple ID 用來設定 App 以安裝到這台裝置。帳密會安全存在本機鑰匙圈，只會傳給 Apple 驗證。</string>
+	<key>day</key>
+	<string>天</string>
+	<key>days</key>
+	<string>天</string>
+	<key>ms</key>
+	<string>毫秒</string>
+	<key>public + private</key>
+	<string>公開 + 私密</string>
+	<key>v0.6.0 • Installed</key>
+	<string>v0.6.0 • 已安裝</string>
+</dict>
+</plist>

@@ -493,7 +493,7 @@ struct SideSignConfigurationView: View {
     }
 
     private func sectionHeader(_ title: String) -> some View {
-        Text(title)
+        Text(zhL(title))
             .font(.system(size: 13, weight: .semibold))
             .foregroundColor(Color.white.opacity(0.6))
             .padding(.horizontal, 16)
@@ -508,11 +508,11 @@ struct SideSignConfigurationView: View {
     ) -> some View {
         VStack(alignment: .leading, spacing: 6) {
             HStack {
-                Text(title)
+                Text(zhL(title))
                     .font(.system(size: 15, weight: .bold))
                     .foregroundColor(.white)
                 Spacer()
-                Text(headerKey)
+                Text(zhL(headerKey))
                     .font(.system(size: 11, design: .monospaced))
                     .foregroundColor(Color.white.opacity(0.45))
             }
@@ -527,7 +527,7 @@ struct SideSignConfigurationView: View {
                     .background(Color.white.opacity(0.06))
                     .cornerRadius(8)
                 #else
-                TextField(placeholder, text: text)
+                TextField(zhL(placeholder), text: text)
                     .font(.system(size: 13, design: .monospaced))
                     .foregroundColor(.primary)
                     .padding(8)
@@ -535,7 +535,7 @@ struct SideSignConfigurationView: View {
                     .cornerRadius(8)
                 #endif
             } else {
-                TextField(placeholder, text: text)
+                TextField(zhL(placeholder), text: text)
                     .font(.system(size: 13, design: .monospaced))
                     .foregroundColor(.primary)
                     .autocapitalization(.none)

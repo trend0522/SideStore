@@ -151,13 +151,13 @@ struct CacheItemRow: View {
             }
             
             VStack(alignment: .leading, spacing: 2) {
-                Text(item.name)
+                Text(zhL(item.name))
                     .font(.body)
                     .fontWeight(.semibold)
                     .lineLimit(1)
                 
                 if let bundleID = item.bundleIdentifier {
-                    Text(bundleID)
+                    Text(zhL(bundleID))
                         .font(.caption)
                         .foregroundColor(.secondary)
                         .lineLimit(1)
@@ -166,7 +166,7 @@ struct CacheItemRow: View {
             
             Spacer()
             
-            Text(item.sizeString)
+            Text(zhL(item.sizeString))
                 .font(.subheadline)
                 .foregroundColor(.secondary)
         }

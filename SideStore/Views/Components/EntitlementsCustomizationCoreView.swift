@@ -158,7 +158,7 @@ public struct EntitlementsCustomizationCoreView: View {
                     .foregroundColor(.primary)
 
                 if viewModel.targets.count <= 1 {
-                    Text(viewModel.bundleID)
+                    Text(zhL(viewModel.bundleID))
                         .font(.system(size: 12, weight: .medium, design: .monospaced))
                         .foregroundColor(.secondary)
                         .lineLimit(1)
@@ -224,7 +224,7 @@ public struct EntitlementsCustomizationCoreView: View {
             if style == .sheet {
                 HStack {
                     if viewModel.targets.count <= 1 {
-                        Text(viewModel.bundleID)
+                        Text(zhL(viewModel.bundleID))
                             .font(.system(size: 12, weight: .medium, design: .monospaced))
                             .foregroundColor(.secondary)
                             .lineLimit(1)
@@ -259,7 +259,7 @@ public struct EntitlementsCustomizationCoreView: View {
                         viewModel.selectTarget(id: target.id)
                     } label: {
                         HStack {
-                            Text(target.name)
+                            Text(zhL(target.name))
                             if target.id == viewModel.selectedTargetID {
                                 Image(systemName: "checkmark")
                             }
@@ -283,7 +283,7 @@ public struct EntitlementsCustomizationCoreView: View {
                                 .foregroundColor(.secondary)
                         }
 
-                        Text(viewModel.selectedTargetID)
+                        Text(zhL(viewModel.selectedTargetID))
                             .font(.system(size: 11, design: .monospaced))
                             .foregroundColor(.secondary)
                             .lineLimit(1)
@@ -382,7 +382,7 @@ public struct EntitlementsCustomizationCoreView: View {
             HStack(alignment: .center, spacing: 8) {
                 VStack(alignment: .leading, spacing: 4) {
                     HStack(spacing: 6) {
-                        Text(entry.key)
+                        Text(zhL(entry.key))
                             .font(.system(size: 13, weight: .semibold, design: .monospaced))
                             .foregroundColor(.primary)
                             .lineLimit(isKeyExpanded ? nil : 1)
@@ -423,7 +423,7 @@ public struct EntitlementsCustomizationCoreView: View {
                     }
 
                     if let known = Entitlement.allKnown.first(where: { $0.id == entry.key }) {
-                        Text(known.displayName)
+                        Text(zhL(known.displayName))
                             .font(.system(size: 12, weight: .medium))
                             .foregroundColor(.secondary)
                     }
@@ -475,7 +475,7 @@ public struct EntitlementsCustomizationCoreView: View {
                     let itemKey = "\(entry.id.uuidString)-arr-\(index)"
                     let isItemExpanded = expandedItemIDs.contains(itemKey)
                     HStack(spacing: 6) {
-                        Text(item)
+                        Text(zhL(item))
                             .font(.system(size: 12, design: .monospaced))
                             .foregroundColor(.primary)
                             .lineLimit(isItemExpanded ? nil : 1)
@@ -571,11 +571,11 @@ public struct EntitlementsCustomizationCoreView: View {
         return HStack(alignment: .center, spacing: 12) {
             VStack(alignment: .leading, spacing: 3) {
                 HStack(spacing: 6) {
-                    Text(entitlement.displayName)
+                    Text(zhL(entitlement.displayName))
                         .font(.system(size: 14, weight: .semibold))
                         .foregroundColor(.primary)
 
-                    Text(entitlement.valueType.rawValue)
+                    Text(zhL(entitlement.valueType.rawValue))
                         .font(.system(size: 9, weight: .bold))
                         .foregroundColor(.secondary)
                         .padding(.horizontal, 5)
@@ -584,12 +584,12 @@ public struct EntitlementsCustomizationCoreView: View {
                         .clipShape(Capsule())
                 }
 
-                Text(entitlement.rawValue)
+                Text(zhL(entitlement.rawValue))
                     .font(.system(size: 11, design: .monospaced))
                     .foregroundColor(.secondary)
                     .lineLimit(isEntExpanded ? nil : 1)
 
-                Text(entitlement.summary)
+                Text(zhL(entitlement.summary))
                     .font(.system(size: 11))
                     .foregroundColor(.secondary)
                     .lineLimit(isEntExpanded ? nil : 2)
@@ -656,7 +656,7 @@ public struct EntitlementsCustomizationCoreView: View {
                 Section(header: Text("Type")) {
                     Picker("Value Type", selection: $viewModel.newCustomType) {
                         ForEach(EntitlementValueType.allCases) { type in
-                            Text(type.rawValue).tag(type)
+                            Text(zhL(type.rawValue)).tag(type)
                         }
                     }
                     .pickerStyle(SegmentedPickerStyle())

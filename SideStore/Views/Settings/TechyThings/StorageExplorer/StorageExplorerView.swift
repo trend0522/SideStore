@@ -244,9 +244,9 @@ private struct StorageLocationRowView: View {
                 .foregroundColor(.accentColor)
             
             VStack(alignment: .leading, spacing: 2) {
-                Text(location.name)
+                Text(zhL(location.name))
                     .font(.headline)
-                Text(location.subtitle)
+                Text(zhL(location.subtitle))
                     .font(.caption)
                     .foregroundColor(.secondary)
             }
@@ -292,7 +292,7 @@ private struct StorageExplorerFooterView: View {
                     Text("App Storage Used:")
                         .font(.footnote.weight(.semibold))
                         .foregroundColor(.secondary)
-                    Text(appStorageUsedString)
+                    Text(zhL(appStorageUsedString))
                         .font(.footnote.weight(.medium))
                         .foregroundColor(.secondary)
                 }
@@ -302,7 +302,7 @@ private struct StorageExplorerFooterView: View {
                     Text("Available Space:")
                         .font(.footnote.weight(.semibold))
                         .foregroundColor(.secondary)
-                    Text(freeHardwareSpaceString)
+                    Text(zhL(freeHardwareSpaceString))
                         .font(.footnote.weight(.medium))
                         .foregroundColor(.secondary)
                 }
@@ -312,7 +312,7 @@ private struct StorageExplorerFooterView: View {
                     Text("Total Space:")
                         .font(.footnote.weight(.semibold))
                         .foregroundColor(.secondary)
-                    Text(totalHardwareSpaceString)
+                    Text(zhL(totalHardwareSpaceString))
                         .font(.footnote.weight(.medium))
                         .foregroundColor(.secondary)
                 }

@@ -26,7 +26,7 @@ struct PrivateKeyTextInputView: View {
         NavigationView {
             VStack(spacing: 12) {
                 if let errorMessage {
-                    Text(errorMessage)
+                    Text(zhL(errorMessage))
                         .foregroundColor(.red)
                         .font(.caption)
                         .padding(.horizontal)

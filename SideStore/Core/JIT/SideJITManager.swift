@@ -172,8 +172,8 @@ extension SideJITManager {
             message: "Would you like to enable SideJITServer",
             preferredStyle: .alert
         )
-        alert.addAction(UIAlertAction(title: "OK", style: .default) { _ in UserDefaults.standard.isSideJITServerEnabled = true })
-        alert.addAction(UIAlertAction(title: "Cancel", style: .cancel))
+        alert.addAction(UIAlertAction(title: NSLocalizedString("OK", comment: ""), style: .default) { _ in UserDefaults.standard.isSideJITServerEnabled = true })
+        alert.addAction(UIAlertAction(title: NSLocalizedString("Cancel", comment: ""), style: .cancel))
         presentingVC.present(alert, animated: true)
     }
 }

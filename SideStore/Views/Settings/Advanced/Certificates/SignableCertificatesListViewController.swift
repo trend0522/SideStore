@@ -49,21 +49,21 @@ struct SignableCertificateRowView: View {
                 if cert.machineName != nil {
                     (
                         Text("Name: ").font(.system(size: 10))
-                        + Text(certName).font(.system(size: 10))
+                        + Text(zhL(certName)).font(.system(size: 10))
                     )
                     .foregroundColor(Color(uiColor: .lightGray))
                 }
                 
                 (
                     Text("Serial: ").font(.system(size: 11))
-                    + Text(cert.serialNumber).font(.system(size: 11, design: .monospaced))
+                    + Text(zhL(cert.serialNumber)).font(.system(size: 11, design: .monospaced))
                 )
                 .foregroundColor(Color(uiColor: .lightGray))
                 
                 if let ident = cert.identifier, !ident.isEmpty {
                     (
                         Text("ID: ").font(.system(size: 10))
-                        + Text(ident).font(.system(size: 10, design: .monospaced))
+                        + Text(zhL(ident)).font(.system(size: 10, design: .monospaced))
                     )
                     .foregroundColor(Color(uiColor: .lightGray))
                 }
@@ -71,7 +71,7 @@ struct SignableCertificateRowView: View {
                 if let brief = briefInfo {
                     (
                         Text("Type: ").font(.system(size: 10))
-                        + Text(brief.type).font(.system(size: 10))
+                        + Text(zhL(brief.type)).font(.system(size: 10))
                     )
                     .foregroundColor(Color(uiColor: .lightGray))
                     
@@ -85,7 +85,7 @@ struct SignableCertificateRowView: View {
                 if let req = cert.requesterEmail, !req.isEmpty {
                     (
                         Text("Requester: ").font(.system(size: 10))
-                        + Text(req).font(.system(size: 10))
+                        + Text(zhL(req)).font(.system(size: 10))
                     )
                     .foregroundColor(Color(uiColor: .lightGray))
                 }
@@ -99,7 +99,7 @@ struct SignableCertificateRowView: View {
                 if let status = statusText {
                     (
                         Text("Status: ").font(.system(size: 10))
-                        + Text(status).font(.system(size: 10, weight: .bold))
+                        + Text(zhL(status)).font(.system(size: 10, weight: .bold))
                     )
                     .foregroundColor(isAppCert ? .green : .cyan)
                 }

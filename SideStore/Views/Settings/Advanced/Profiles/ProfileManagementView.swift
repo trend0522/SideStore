@@ -181,7 +181,7 @@ struct ProfileManagementView: View {
             if let message = viewModel.toastMessage {
                 VStack {
                     Spacer()
-                    Text(message)
+                    Text(zhL(message))
                         .font(.footnote)
                         .padding(.horizontal, 16)
                         .padding(.vertical, 10)
@@ -437,7 +437,7 @@ private struct ProfileManagementRowView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 5) {
             HStack {
-                Text(profile.name)
+                Text(zhL(profile.name))
                     .font(.headline)
                 Spacer()
                 if isRemote {
@@ -502,11 +502,11 @@ private struct ProfileManagementRowView: View {
             }
 
             HStack {
-                Text(profile.bundleIdentifier)
+                Text(zhL(profile.bundleIdentifier))
                     .font(.subheadline)
                     .foregroundColor(.secondary)
                 Spacer()
-                Text(profile.teamName)
+                Text(zhL(profile.teamName))
                     .font(.caption2)
                     .foregroundColor(.secondary)
             }

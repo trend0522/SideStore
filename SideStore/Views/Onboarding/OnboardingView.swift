@@ -181,9 +181,9 @@ private struct WelcomeStep: View {
                 .frame(width: 32, height: 32)
 
             VStack(alignment: .leading, spacing: 2) {
-                Text(title)
+                Text(zhL(title))
                     .font(.headline)
-                Text(description)
+                Text(zhL(description))
                     .font(.footnote)
                     .foregroundColor(.secondary)
             }
@@ -262,7 +262,7 @@ private struct PairingFileStep: View {
                 #endif
 
                 if let errorMessage {
-                    Text(errorMessage)
+                    Text(zhL(errorMessage))
                         .font(.footnote)
                         .foregroundColor(.red)
                         .multilineTextAlignment(.center)
@@ -414,7 +414,7 @@ private struct LocalDevVPNStep: View {
                         HStack(spacing: 6) {
                             Image(systemName: "exclamationmark.triangle.fill")
                                 .foregroundColor(.orange)
-                            Text(errorMessage)
+                            Text(zhL(errorMessage))
                                 .font(.footnote)
                                 .foregroundColor(.secondary)
                         }
@@ -606,7 +606,7 @@ private struct AppleIDStep: View {
                 .padding(.horizontal, 32)
 
                 if let errorMessage {
-                    Text(errorMessage)
+                    Text(zhL(errorMessage))
                         .font(.footnote)
                         .foregroundColor(.red)
                         .multilineTextAlignment(.center)
@@ -723,7 +723,7 @@ private struct CompleteStep: View {
                 .font(.system(size: 20))
 
             VStack(alignment: .leading, spacing: 2) {
-                Text(title)
+                Text(zhL(title))
                     .font(.subheadline)
                     .fontWeight(.semibold)
 
@@ -737,7 +737,7 @@ private struct CompleteStep: View {
                         .fontWeight(.medium)
                         .foregroundColor(.orange)
 
-                    Text(warning)
+                    Text(zhL(warning))
                         .font(.caption2)
                         .foregroundColor(.secondary)
                 }

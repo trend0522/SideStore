@@ -360,7 +360,7 @@ struct UserCustomizationsView: View {
                                 }
                             }) {
                                 HStack {
-                                    Text(backend.rawValue)
+                                    Text(zhL(backend.rawValue))
                                         .font(.system(size: 17, weight: .bold))
                                         .foregroundColor(.white)
                                     Spacer()
@@ -407,10 +407,10 @@ struct UserCustomizationsView: View {
                             }) {
                                 HStack {
                                     VStack(alignment: .leading, spacing: 3) {
-                                        Text(mode.displayName)
+                                        Text(zhL(mode.displayName))
                                             .font(.system(size: 17, weight: .bold))
                                             .foregroundColor(isBackgroundServiceEnabled ? .white : Color.white.opacity(0.4))
-                                        Text(mode.subtitle)
+                                        Text(zhL(mode.subtitle))
                                             .font(.system(size: 13))
                                             .foregroundColor(Color.white.opacity(isBackgroundServiceEnabled ? 0.6 : 0.3))
                                     }
@@ -534,12 +534,12 @@ struct UserCustomizationsView: View {
     private func toggleRow(title: String, subtitle: String? = nil, isOn: Binding<Bool>) -> some View {
         HStack {
             VStack(alignment: .leading, spacing: 2) {
-                Text(title)
+                Text(zhL(title))
                     .font(.system(size: 17, weight: .bold))
                     .foregroundColor(.white)
                     .fixedSize(horizontal: false, vertical: true)
                 if let subtitle = subtitle {
-                    Text(subtitle)
+                    Text(zhL(subtitle))
                         .font(.system(size: 12, weight: .regular))
                         .foregroundColor(Color.white.opacity(0.6))
                         .fixedSize(horizontal: false, vertical: true)
@@ -566,12 +566,12 @@ struct UserCustomizationsView: View {
         SwiftUI.Button(action: onTap) {
             VStack(alignment: .leading, spacing: 6) {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(title)
+                    Text(zhL(title))
                         .font(.system(size: 17, weight: .bold))
                         .foregroundColor(.white)
                         .fixedSize(horizontal: false, vertical: true)
                     if let subtitle = subtitle {
-                        Text(subtitle)
+                        Text(zhL(subtitle))
                             .font(.system(size: 12, weight: .regular))
                             .foregroundColor(Color.white.opacity(0.6))
                             .fixedSize(horizontal: false, vertical: true)
@@ -815,7 +815,7 @@ struct UserCustomizationsView: View {
                     Spacer()
                     Picker("", selection: customizeAppExtensionsBinding) {
                         ForEach(AppExtensionCustomization.allCases) { (option: AppExtensionCustomization) in
-                            Text(option.displayName).tag(option)
+                            Text(zhL(option.displayName)).tag(option)
                         }
                     }
                     .pickerStyle(.menu)
@@ -834,7 +834,7 @@ struct UserCustomizationsView: View {
                     Spacer()
                     Picker("", selection: appImportSourceModeBinding) {
                         ForEach(AppImportSourceMode.allCases) { (option: AppImportSourceMode) in
-                            Text(option.displayName).tag(option)
+                            Text(zhL(option.displayName)).tag(option)
                         }
                     }
                     .pickerStyle(.menu)

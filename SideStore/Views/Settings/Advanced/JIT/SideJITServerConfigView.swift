@@ -153,7 +153,7 @@ struct SideJITServerConfigView: View {
                     Circle()
                         .fill(connectionStatus.color)
                         .frame(width: 8, height: 8)
-                    Text(connectionStatus.title)
+                    Text(zhL(connectionStatus.title))
                         .font(.subheadline.weight(.medium))
                         .foregroundColor(.secondary)
                 }
@@ -285,14 +285,14 @@ struct SideJITServerConfigView: View {
         Section(header: Text("Latest Server Response")) {
             VStack(alignment: .leading, spacing: 8) {
                 HStack {
-                    Text(log.httpMethod)
+                    Text(zhL(log.httpMethod))
                         .font(.system(.caption, design: .monospaced).bold())
                         .padding(.horizontal, 6)
                         .padding(.vertical, 2)
                         .background(Color.secondary.opacity(0.2))
                         .cornerRadius(4)
                     
-                    Text(log.endpoint)
+                    Text(zhL(log.endpoint))
                         .font(.system(.caption, design: .monospaced))
                         .foregroundColor(.secondary)
                         .lineLimit(1)
@@ -310,7 +310,7 @@ struct SideJITServerConfigView: View {
                 
                 ScrollView(.vertical, showsIndicators: true) {
                     ScrollView(.horizontal, showsIndicators: false) {
-                        Text(log.prettyPayload)
+                        Text(zhL(log.prettyPayload))
                             .font(.system(.caption, design: .monospaced))
                             .foregroundColor(.primary)
                             .multilineTextAlignment(.leading)

@@ -51,12 +51,12 @@ struct AppIDDetailView: View {
                             VStack(alignment: .leading, spacing: 2) {
                                 Text(displayName(for: feature))
                                     .font(.subheadline)
-                                Text(feature.rawValue)
+                                Text(zhL(feature.rawValue))
                                     .font(.caption2)
                                     .foregroundColor(.secondary)
                             }
                             Spacer()
-                            Text(value)
+                            Text(zhL(value))
                                 .font(.caption)
                                 .foregroundColor(value == "true" ? .green : .secondary)
                         }
@@ -81,10 +81,10 @@ struct AppIDDetailView: View {
                         } label: {
                             HStack {
                                 VStack(alignment: .leading, spacing: 2) {
-                                    Text(group.name)
+                                    Text(zhL(group.name))
                                         .font(.subheadline)
                                         .foregroundColor(.primary)
-                                    Text(group.identifier)
+                                    Text(zhL(group.identifier))
                                         .font(.caption)
                                         .foregroundColor(.secondary)
                                 }

@@ -66,7 +66,7 @@ struct AppIDsListView: View {
                                             .cornerRadius(6)
                                     }
                                 }
-                                Text(appID.bundleIdentifier)
+                                Text(zhL(appID.bundleIdentifier))
                                     .font(.subheadline)
                                     .foregroundColor(.secondary)
                                 HStack {
@@ -163,7 +163,7 @@ struct AppIDsListView: View {
         .alert(isPresented: $showDeleteConfirmation) {
             Alert(
                 title: Text(viewModel.isPaidAccount ? "Delete App ID?" : "Warning: Delete App ID?"),
-                message: Text(deleteAlertMessage),
+                message: Text(zhL(deleteAlertMessage)),
                 primaryButton: .destructive(Text("Delete")) {
                     if let target = appIDToDelete {
                         Task {

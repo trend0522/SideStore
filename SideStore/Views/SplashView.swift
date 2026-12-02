@@ -56,7 +56,7 @@ struct SplashView: View {
                 Spacer()
 
                 if !viewModel.status.isEmpty {
-                    Text(viewModel.status)
+                    Text(zhL(viewModel.status))
                         .font(.system(size: 14))
                         .foregroundColor(.secondary)
                         .transition(.opacity)

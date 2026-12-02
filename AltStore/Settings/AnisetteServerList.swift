@@ -341,7 +341,7 @@ struct AnisetteServersView: View {
 
                                 VStack(alignment: .leading, spacing: 2) {
                                     HStack(spacing: 6) {
-                                        Text(item.name)
+                                        Text(zhL(item.name))
                                             .font(.body)
                                             .foregroundColor(item.isHidden ? .secondary : .primary)
 
@@ -355,7 +355,7 @@ struct AnisetteServersView: View {
                                         }
                                     }
 
-                                    Text(item.address)
+                                    Text(zhL(item.address))
                                         .font(.caption)
                                         .foregroundColor(.secondary)
                                 }
@@ -457,7 +457,7 @@ struct AnisetteServersView: View {
                                 .autocapitalization(.none)
                                 .disableAutocorrection(true)
                         } else {
-                            Text(viewModel.source)
+                            Text(zhL(viewModel.source))
                                 .font(.subheadline)
                                 .foregroundColor(.primary)
                                 .lineLimit(1)

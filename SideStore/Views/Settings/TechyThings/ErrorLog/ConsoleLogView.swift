@@ -243,7 +243,7 @@ public struct ConsoleLogView: View {
            
            // Custom Header Bar (similar to QuickLook's preview screen)
            HStack(spacing: 12) {
-               Text(viewModel.activeHeaderTitle)
+               Text(zhL(viewModel.activeHeaderTitle))
                    .font(.system(size: 22, weight: .semibold))
                    .foregroundColor(.white)
                    .lineLimit(1)
@@ -443,7 +443,7 @@ public struct ConsoleLogView: View {
                         ForEach(viewModel.logLines.indices, id: \.self) { index in
                             let line = viewModel.logLines[index]
                             let displayLine = showTimestamp ? line : stripTimestamp(from: line)
-                             Text(displayLine)
+                             Text(zhL(displayLine))
                                  .font(.system(size: fontSize, design: .monospaced))
                                  .foregroundColor(.white)
                                  #if !os(tvOS)

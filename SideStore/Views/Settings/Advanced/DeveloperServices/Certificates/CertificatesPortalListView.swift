@@ -117,7 +117,7 @@ private struct CertificatePortalRow: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
             HStack {
-                Text(certificate.name)
+                Text(zhL(certificate.name))
                     .font(.headline)
                 Spacer()
                 if isExpired {
@@ -145,7 +145,7 @@ private struct CertificatePortalRow: View {
             }
 
             if let type = certificate.certificateType {
-                Text(type)
+                Text(zhL(type))
                     .font(.caption2)
                     .fontWeight(.medium)
                     .padding(.horizontal, 6)
@@ -156,7 +156,7 @@ private struct CertificatePortalRow: View {
             }
 
             if let machine = certificate.machineName {
-                Text(machine)
+                Text(zhL(machine))
                     .font(.subheadline)
                     .foregroundColor(.secondary)
             }

@@ -82,7 +82,7 @@ struct CodeResourcesViewer: View {
                 Section {
                     Picker("Display Mode", selection: $filterMode) {
                         ForEach(FilterMode.allCases, id: \.self) { mode in
-                            Text(mode.rawValue).tag(mode)
+                            Text(zhL(mode.rawValue)).tag(mode)
                         }
                     }
                     .pickerStyle(SegmentedPickerStyle())
@@ -98,7 +98,7 @@ struct CodeResourcesViewer: View {
                             ForEach(filteredRules) { rule in
                                 VStack(alignment: .leading, spacing: 4) {
                                     HStack {
-                                        Text(rule.pattern)
+                                        Text(zhL(rule.pattern))
                                             .font(.system(size: 13, design: .monospaced))
                                             .foregroundColor(.primary)
                                         Spacer()
@@ -149,7 +149,7 @@ struct CodeResourcesViewer: View {
 
                                         VStack(alignment: .leading, spacing: 2) {
                                             HStack {
-                                                Text(entry.path)
+                                                Text(zhL(entry.path))
                                                     .font(.system(size: 13, design: .monospaced))
                                                     .foregroundColor(.primary)
                                                 Spacer()
@@ -215,7 +215,7 @@ struct CodeResourcesViewer: View {
                         .foregroundColor(.orange)
                     Text("Parse Error")
                         .font(.headline)
-                    Text(err)
+                    Text(zhL(err))
                         .font(.subheadline)
                         .foregroundColor(.secondary)
                         .multilineTextAlignment(.center)
@@ -233,7 +233,7 @@ struct CodeResourcesViewer: View {
         #else
         .listStyle(GroupedListStyle())
         #endif
-        .navigationTitle(url.lastPathComponent)
+        .navigationTitle(zhL(url.lastPathComponent))
         .searchable(text: $searchQuery, prompt: "Search sealed files or rules")
         .overlay(
             AppInfoToastView(isShowing: $isShowingToast, message: toastMessage)

@@ -391,11 +391,11 @@ struct PairingFileManagementView: View {
             viewModel.toggleReveal(for: fieldKey)
         } label: {
             HStack {
-                Text(label)
+                Text(zhL(label))
                     .font(.system(size: 14))
                     .foregroundColor(Color.white.opacity(0.6))
                 Spacer()
-                Text(displayValue)
+                Text(zhL(displayValue))
                     .font(.system(size: 13, weight: .medium, design: isRevealed ? .monospaced : .default))
                     .foregroundColor(Color.white.opacity(0.9))
             }
@@ -407,11 +407,11 @@ struct PairingFileManagementView: View {
 
     private func infoRow(label: String, value: String, isMonospaced: Bool = false) -> some View {
         HStack {
-            Text(label)
+            Text(zhL(label))
                 .font(.system(size: 14))
                 .foregroundColor(Color.white.opacity(0.6))
             Spacer()
-            Text(value)
+            Text(zhL(value))
                 .font(.system(size: 13, weight: .medium, design: isMonospaced ? .monospaced : .default))
                 .foregroundColor(Color.white.opacity(0.85))
                 .lineLimit(1)

@@ -62,7 +62,9 @@ jobs:
           mkdir lc && cd lc
           curl -fsSL -o lc.ipa https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa
           unzip -q lc.ipa
-          wget -q https://github.com/LiveContainer/dylibify/releases/download/1.0/dylibify && chmod +x dylibify
+          # 預編版只有 arm64，Intel runner 跑不動 → 現場編
+          curl -fsSL -o main.m https://raw.githubusercontent.com/LiveContainer/dylibify/HEAD/main.m
+          clang main.m -framework Foundation -fobjc-arc -o dylibify
           FW=Payload/LiveContainer.app/Frameworks/SideStoreApp.framework
           cp "$FW/LCAppInfo.plist" ../LCAppInfo.plist
           rm -rf "$FW"
@@ -76,8 +78,10 @@ jobs:
           zip -qr ../LiveContainer+SideStore-zh.ipa Payload -x "._*" -x ".DS_Store"
 
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: zh-ipas
+          if-no-files-found: ignore
           path: |
             SideStore-zh.ipa
             LiveContainer+SideStore-zh.ipa

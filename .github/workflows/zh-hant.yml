@@ -2,12 +2,19 @@ name: zh-Hant build
 
 on:
   workflow_dispatch:
+    inputs:
+      runner:
+        description: runner label
+        default: xcode-27
+      xcode:
+        description: xcode version
+        default: "27.2"
   push:
     branches: [zh-hant]
 
 jobs:
   build:
-    runs-on: xcode-27
+    runs-on: ${{ inputs.runner || 'xcode-27' }}
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
@@ -19,7 +26,7 @@ jobs:
 
       - uses: maxim-lobanov/setup-xcode@v1.6.0
         with:
-          xcode-version: "27.2"
+          xcode-version: ${{ inputs.xcode || '27.2' }}
 
       - name: Pre-populate binary artifacts
         run: |
